@@ -19,7 +19,7 @@ Izbrana je eksperimentalna uredniška zasnova, ker omogoča izrazit ritem in hie
 
 ## Oblikovni koncept
 
-Vizualni sistem je svetla, eksperimentalna digitalna revija: velika kondenzirana tipografija, asimetrični fotografski razporedi, ravni robovi, plastenje fotografij, izvirne ročne SVG-poteze in povezane sekcije. Fotografije, tipografija in animacije skupaj pripovedujejo o KMŠ; referenčne zasnove so služile kot navdih za uredniški značaj, ne kot vir za kopiranje znamke ali fotografij.
+Vizualni sistem je svetla, eksperimentalna digitalna revija: velika kondenzirana tipografija, asimetrični fotografski razporedi, ravni robovi, plastenje fotografij, izvirne ročne SVG-poteze in povezane sekcije. Fotografije, tipografija in animacije skupaj pripovedujejo o KMŠ; referenčne zasnove so služile kot navdih za uredniški značaj, ne kot vir za kopiranje znamke ali fotografij. Skupno dekorativno ozadje teče po glavni vsebini vseh poti.
 
 Vrstni red slogovnih datotek je pomemben: `src/main.tsx` najprej naloži `styles.css`, nato `editorial.css`, ki določa trenutno paleto in uredniško tipografijo.
 
@@ -40,7 +40,7 @@ Anton je namenjen velikim naslovom, DM Sans tekočemu besedilu, Space Grotesk pa
 
 - **Uvodna animacija:** `heroAnimations.ts` z GSAP razkrije besedilne vrstice in umiri fotografski kolaž. CTA ostane dostopen; časovnica je v projektnih preverjanjih izmerjena na približno 0,67 s.
 - **Besedilni razkritji:** `textReveals.ts` uporabi kratke ScrollTrigger prehode. Interaktivne vsebine niso skrite z začetno prosojnostjo.
-- **Fotografska zgodba:** tri galerije na domači strani povezujejo vsebinske sklope. `waveMotion.ts` izračuna odzivno kubično Bézierjevo SVG-pot; GSAP `MotionPathPlugin` premika fotografije po njej, `ScrollTrigger` pa veže napredek na drsenje. Zadnja, glavna galerija ima največ en pin, samo pri širini vsaj 1280 px in višini vsaj 760 px. Dodatna dolžina pina je približno 1,15 višine vidnega polja. Ostali prehodi nimajo pina.
+- **Fotografska zgodba:** dva kratka fotografska prehoda na domači strani uporabljata odzivno Bézierjevo pot in GSAP. Med projekti in članstvom je statični odsek Pisarna KMŠ.
 - **Premikanje fotografij:** gre za dejansko gibanje po ukrivljeni poti (v obliki uredniškega vala `~`), ne le za običajen statičen parallax. Postavitev, odmik in rotacija so prilagojeni manjšim zaslonom.
 - **Hover in navigacija:** fotografije, povezave, filtri in mobilni meni imajo odzive na interakcijo. Mobilni meni se upravlja z gumbom z `aria-expanded` in `aria-controls`, podpira Escape ter zapiranje ob navigaciji.
 - **Gladko drsenje:** Lenis je povezan z enim GSAP tickerjem. Ob `prefers-reduced-motion` se gladko drsenje izklopi.
@@ -52,13 +52,14 @@ Pri `prefers-reduced-motion` so galerije statične, pin in animacijski prehodi s
 
 | Pot | Vsebina in funkcionalnost |
 |---|---|
-| `/` | Uvodni kolaž, števci 45 / 753 / 29, zgodba o KMŠ, projekti, valovne galerije, članstvo, priložnosti, arhivske novice in e-novice |
+| `/` | Uvodni kolaž, števci 45 / 753 / 29, zgodba o KMŠ, projekti, dva fotografska prehoda, Pisarna, članstvo, priložnosti, arhivske novice in e-novice |
 | `/o-nas` | Poslanstvo, ekipa, področja dela, skupščina ter poimenski seznami upravnega odbora, nadzorne komisije in častnega razsodišča |
 | `/dogodki` | Osem projektov s kategorijskimi filtri, števci rezultatov in povezavami na uradne predstavitve; ni koledar prihodnjih terminov |
+| `/pisarna` | Fotografska predstavitev prostora, zemljevid in pot, Koncerti v Pisarni ter povezava na članstvo KMŠ |
 | `/novice` | Arhivske objave iz septembra 2026 s povezavami na izvirne članke |
 | `/clanstvo` | Pojasnila članstva in povezava na [uradni obrazec KMŠ](https://studentski-klubi.si/public-forms/jui1g3swbxz) |
 | `/priloznosti` | Aktivizem, predlaganje idej in sodelovanje pri projektih; CTA-ji pripravijo e-poštni osnutek |
-| `/kontakt` | Uradni kontaktni podatki, uradne ure, družbene povezave, e-poštni osnutek in vdelan Google Maps zemljevid lokacije |
+| `/kontakt` | Uradni kontaktni podatki, uradne ure, družbene povezave, in e-poštni osnutek |
 | `/newsletter` | Razlaga stanja prijav in uradni kanali; demonstracijska polja so onemogočena |
 | Neznana pot | Stran 404 z možnostjo vrnitve na domov |
 
@@ -73,7 +74,7 @@ Pri `prefers-reduced-motion` so galerije statične, pin in animacijski prehodi s
 | Vite 6 | Razvojni strežnik in produkcijska gradnja |
 | React Router 7 | Poti in navigacija v enostranski aplikaciji |
 | GSAP 3 | Časovnice in animacije |
-| ScrollTrigger | Scroll prehodi, razkritja in edini namizni pin |
+| ScrollTrigger | Scroll prehodi in razkritja |
 | MotionPathPlugin | Premikanje fotografij po izračunani Bézierjevi poti |
 | Lenis | Gladko kolesno drsenje, povezano z GSAP |
 | CSS | Postavitve, oblikovni tokeni, odzivnost in preprosti prehodi; Tailwind ni uporabljen |

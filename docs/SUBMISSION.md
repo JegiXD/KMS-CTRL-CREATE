@@ -65,3 +65,15 @@ Zadnja fotografska dopolnitev: Codex je po uporabnikovem naročilu še povečal 
 Na telefonu je dodan animiran hamburger→križec in kratek prehod navigacije, večje povezave/CTA ter jasen prikaz aktivne strani. Zaprt meni je inert, podprti tipkovnica, reduced motion in prehod nazaj na namizje. Manjše mobilne prilagoditve izboljšajo CTA, robove in branje obrazcev. Typecheck/build, 36 responsive primerov ter deset dodatnih menu/motion primerov so uspešni; brez screenshotov. Codex je izvedel React/CSS in Chrome DOM preverjanja; fizične naprave/Safari niso neposredno preizkušeni. [Podrobnosti](MOBILE_NAVIGATION.md).
 
 Dopolnitev ozadne grafike: Codex je rahlo povečal vidnost rdečih potez in obrisanih oznak KMŠ, ob nespremenjeni postavitvi, dekorativnih plasteh in animacijah. Typecheck/build uspešna; brez screenshotov.
+
+## 2026-11-30 — Pisarna KMŠ
+
+Domača stran vodi do članstva, projektov in Pisarne. Odsek Pisarna zamenja pripeto fotografsko galerijo. Nova pot `/pisarna` poveže opis prostora in lokacijo z obstoječim projektom Koncerti v Pisarni ter članstvom KMŠ. Fotografija prikazuje pretekli koncert iz obstoječega kataloga. Opis prenove in prvega Džem sešna izhaja iz reportaže, objavljene 12. 10. 2026. [KMŠ – O nas](https://www.klub-kms.si/o-nas/) · [Dostop.si – Džem sešn](https://www.dostop.si/v-prenovljeni-pisarni-so-glasbeniki-ujeli-ritem-na-dzem-sesn-u/)
+
+Codex je izvedel spremembe React, CSS in dokumentacije po uporabnikovih ciljih. Prodajne povezave in ločeno članstvo Pisarne čakajo na potrjene podatke KMŠ.
+
+Na uporabnikovo zahtevo je Codex odsek »KMŠ / V ŽIVO« z zemljevidom, potjo in označenimi uradnimi urami kluba prestavil s Kontakta na dno strani Pisarna.
+
+Codex je stran Pisarna dopolnil z dvema arhivskima fotografijama in izmenično postavitvijo besedila in fotografij. Vira in izvedenki so opisani v [PHOTO_IMPORT.md](PHOTO_IMPORT.md).
+
+Codex je dekorativno uredniško ozadje uporabil v skupni postavitvi vseh poti, vključno s 404.

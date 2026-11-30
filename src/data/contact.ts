@@ -13,6 +13,9 @@ export const clubContact = {
     { days: 'Petek', hours: '6.00–12.00' },
   ],
 };
+const pisarnaDestination = `Pisarna, ${clubContact.address}, ${clubContact.city}, Slovenija`;
+export const pisarnaDirectionsUrl = `https://www.google.com/maps/dir/?${new URLSearchParams({ api: '1', destination: pisarnaDestination })}`;
+
 export const socials = {
   instagram: 'https://www.instagram.com/klubmariborskihstudentov/',
   facebook: 'https://www.facebook.com/KlubMariborskihStudentov',

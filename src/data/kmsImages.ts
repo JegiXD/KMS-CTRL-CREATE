@@ -14,6 +14,7 @@ export const kmsImages = {
   jazz: { ...kmsPhotos.jazz, category: 'events', name: 'Jazz večeri', caption: 'Ujemi svoj ritem.', placements: ['events', 'gallery'] },
   dobrodelnost: { ...kmsPhotos.dobrodelnost, category: 'community', name: 'Dobrodelnost', caption: 'Majhne akcije. Skupen učinek.', placements: ['about', 'membership', 'contact'] },
   standup: { ...kmsPhotos.standup, category: 'events', name: 'Stand UP', caption: 'Večeri, ki nas nasmejijo.', placements: ['gallery', 'newsletter'] },
+  pisarnaStage: { ...atmospherePhotos.pisarnaStage, category: 'events', name: 'Koncert v Pisarni', caption: 'Arhivski posnetek.', placements: ['pisarna'] },
   pisarna: { ...kmsPhotos.pisarna, category: 'events', name: 'Koncerti v Pisarni', caption: 'Blizu odra. Blizu ljudem.', placements: ['gallery', 'news'] },
 } as const;
 

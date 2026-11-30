@@ -1,5 +1,4 @@
 import { EditorialPhoto } from '../components/editorial/EditorialPhoto';
-import LocationSection from '../components/editorial/LocationSection';
 import { Link } from 'react-router-dom';
 import { Clock, Facebook, Instagram, Mail, MapPin, Phone, Youtube } from 'lucide-react';
 import { clubContact, contactCheckedAt, contactSource, socials } from '../data/contact';
@@ -43,7 +42,6 @@ export default function Contact() {
           <p className="helper">Če nimaš nastavljenega e-poštnega programa, naslov <strong>{clubContact.email}</strong> prekopiraj v svojo spletno pošto.</p>
         </div>
       </section>
-      <LocationSection />
       <section className="section white-section contact-newsletter"><p className="eyebrow">NOVICE KMŠ</p><h2>SPREMLJAJ <em>DOGAJANJE.</em></h2><p className="lead">Novosti najdeš na naših uradnih kanalih. Preveri tudi stanje prijav na e-novice.</p><Link className="pill" to="/newsletter">E-NOVICE / STANJE PRIJAV ↗</Link></section>
     </>
   );

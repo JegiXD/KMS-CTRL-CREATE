@@ -2,10 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { ArrowUpRight, Instagram, Facebook, Youtube } from 'lucide-react';
 import SmoothScroll from './SmoothScroll';
+import { EditorialBackground } from './editorial/Graphics';
 import { clubContact } from '../data/contact';
 import { membershipUrl, socials } from '../data/content';
 
-const navigation = [['/', 'Domov'], ['/o-nas', 'O nas'], ['/dogodki', 'Dogodki'], ['/novice', 'Novice'], ['/clanstvo', 'Članstvo'], ['/priloznosti', 'Priložnosti'], ['/kontakt', 'Kontakt']];
+const navigation = [['/', 'Domov'], ['/o-nas', 'O nas'], ['/dogodki', 'Dogodki'], ['/pisarna', 'Pisarna'], ['/novice', 'Novice'], ['/clanstvo', 'Članstvo'], ['/priloznosti', 'Priložnosti'], ['/kontakt', 'Kontakt']];
 export default function Layout() {
   const [open, setOpen] = useState(false);
   const [compact, setCompact] = useState(() => window.matchMedia('(max-width: 1100px)').matches);
@@ -57,7 +58,10 @@ export default function Layout() {
         <a href={membershipUrl} target="_blank" rel="noopener noreferrer" className="nav-join" onClick={closeMenu}>POSTANI ČLAN <ArrowUpRight size={15} aria-hidden="true" /></a>
       </nav>
     </header>
-    <main id="main-content" tabIndex={-1}><Outlet /></main>
+    <main id="main-content" className="editorial-content" tabIndex={-1}>
+      <EditorialBackground />
+      <Outlet />
+    </main>
     <footer className="footer">
       <div className="footer-large">SKUPAJ. <span>V MARIBORU.</span></div>
       <div className="footer-grid"><div><strong>KMŠ / KLUB MARIBORSKIH ŠTUDENTOV</strong><p>{clubContact.address}, {clubContact.city}</p><a href={`mailto:${clubContact.email}`}>{clubContact.email}</a><a href={clubContact.phoneHref}>{clubContact.phone}</a><Link to="/kontakt">URADNE URE & KONTAKT ↗</Link></div>

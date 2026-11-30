@@ -53,7 +53,7 @@ export default function Events() {
         <p className="helper projects-image-note">Fotografije so iz uradnih predstavitev projektov KMŠ in prikazujejo pretekle izvedbe.</p>
         <div className="events-grid projects-grid" id="project-results">
           {visibleEvents.map(event => (
-            <article className="event-card project-card" key={event.slug} aria-labelledby={`project-${event.slug}`}>
+            <article className="event-card project-card" id={`dogodek-${event.slug}`} key={event.slug} aria-labelledby={`project-${event.slug}`}>
               <SmartImage src={event.photo} webpSrc={event.photoWebp} alt={event.photoAlt} />
               <div className="project-card-content">
                 <p className="photo-credit">Foto / vir: <a href={event.photoSource} target="_blank" rel="noopener noreferrer">{event.photoCredit} ↗</a></p>

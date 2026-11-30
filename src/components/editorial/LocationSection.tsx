@@ -1,13 +1,12 @@
 import { useRef } from 'react';
 import { ArrowUpRight, Clock, MapPin } from 'lucide-react';
 import { revealEditorial } from '../../animations/textReveals';
-import { clubContact, contactCheckedAt, contactSource } from '../../data/contact';
+import { clubContact, contactCheckedAt, contactSource, pisarnaDirectionsUrl } from '../../data/contact';
 import { useGsapContext } from '../../hooks/useGsapContext';
 import './LocationSection.css';
 
 const destination = `Pisarna, ${clubContact.address}, ${clubContact.city}, Slovenija`;
 const mapUrl = `https://www.google.com/maps?${new URLSearchParams({ q: destination, z: '16', output: 'embed', hl: 'sl' })}`;
-const directionsUrl = `https://www.google.com/maps/dir/?${new URLSearchParams({ api: '1', destination })}`;
 
 export default function LocationSection() {
   const root = useRef<HTMLElement>(null);
@@ -27,7 +26,7 @@ export default function LocationSection() {
             <MapPin size={26} aria-hidden="true" />
             <div><strong>Pisarna</strong><span>{clubContact.address}<br />{clubContact.city}</span></div>
           </address>
-          <a className="pill location-directions" href={directionsUrl} target="_blank" rel="noopener noreferrer">
+          <a className="pill location-directions" href={pisarnaDirectionsUrl} target="_blank" rel="noopener noreferrer">
             Prikaži pot <ArrowUpRight size={19} aria-hidden="true" />
           </a>
           <div className="location-hours">

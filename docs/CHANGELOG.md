@@ -2,6 +2,32 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## 2026-11-30 — Fotografija ob e-novicah
+
+Codex je domačemu odseku »Ostajajmo povezani« dodal obstoječo fotografijo občinstva Stand UP iz kataloga KMŠ in nalepko umestil ob fotografijo.
+
+## 2026-11-30 — Skupno uredniško ozadje
+
+Codex je dekorativno ozadje prestavil v skupno postavitev, kjer pokriva vse poti in 404. Svetli odseki uporabljajo prosojne površine, da je motiv viden vzdolž vsebine.
+
+## 2026-11-30 — Fotografiji na strani Pisarna
+
+Codex je dodal dve arhivski fotografiji in izmenično postavitev. Uvodna fotografija je v mreži in je prikazana v celoti. Vse tri fotografije so zasukane v izmeničnih smereh, z manjšim nagibom na ožjih zaslonih. Tretja ima večji okvir. Codex je na strani Pisarna ponovno uporabil dekorativno ozadje z domače strani po celotni višini. Na telefonu sta besedilo in fotografija v enem stolpcu. [Viri fotografij](PHOTO_IMPORT.md).
+
+## 2026-11-30 — Ozadje odseka na strani Priložnosti
+
+Codex je odseku »Začnimo s pogovorom« nastavil svetlo rožnato ozadje, temno besedilo in standardni rdeči gumb.
+
+## 2026-11-30 — Ozadje odseka za članstvo
+
+Codex je na uporabnikovo zahtevo odseku »Tvoj prostor je tukaj« nastavil svetlo rožnato ozadje iz uredniške palete, temno besedilo in rdeč gumb.
+
+## 2026-11-30 — Pisarna KMŠ
+
+Domača stran vodi do članstva, projektov in Pisarne. Odsek Pisarna zamenja pripeto fotografsko galerijo. Nova pot `/pisarna` poveže opis prostora in lokacijo z obstoječim projektom Koncerti v Pisarni ter članstvom KMŠ. Fotografija prikazuje pretekli koncert iz obstoječega kataloga. Opis prenove in prvega Džem sešna izhaja iz reportaže, objavljene 12. 10. 2026. [KMŠ – O nas](https://www.klub-kms.si/o-nas/) · [Dostop.si – Džem sešn](https://www.dostop.si/v-prenovljeni-pisarni-so-glasbeniki-ujeli-ritem-na-dzem-sesn-u/)
+
+Na strani Pisarna sta dodana opis uporabe prostora in spodnji odsek z naslovom ter povezavo za pot. Odsek »KMŠ / V ŽIVO« z zemljevidom in potjo je prestavljen s Kontakta na dno strani Pisarna. Codex je izvedel spremembe React, CSS in dokumentacije po uporabnikovih ciljih. Prodajne povezave in ločeno članstvo Pisarne čakajo na potrjene podatke KMŠ.
+
 ## 2026-11-03 — GitHub posodobitev korakov 03–05
 
 - Na uporabnikovo zahtevo pripravljeni in naloženi hero, povezana scroll zgodba ter stran dogodkov z dokumentiranimi viri in predogledi na vejo `main` repozitorija `JegiXD/KMS-CTRL-CREATE`.

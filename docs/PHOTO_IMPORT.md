@@ -48,3 +48,7 @@ Hero in ScrollStory uporabljata iste tri slike iz projektov Ftrgatev, KMŠ ODER 
 - Fizične naprave in drugi brskalniki niso preverjeni. Slikovni predogledi niso ustvarjeni.
 
 AI: Codex je popravil priloženi downloader, prenesel datoteke, preveril izvore in izvirnike, uredniško izbral fotografije, pripravil optimizacijo s Pillow, vključitev in preverjanja ter dokumentacijo. Fotografije niso AI ustvarjene ali retuširane. Copilot pri tem uvozu ni bil uporabljen; prejšnja uporabnikova prenova ostaja ohranjena.
+
+## Fotografiji za stran Pisarna
+
+Odsek o prostoru uporablja obstoječo fotografijo občinstva Stand UP v Pisarni. Odsek o dogajanju uporablja arhivski koncertni posnetek iz datoteke `KMS-Foto-Paket/assets/events/kms-pisarna-003.jpg`. Lokalni izvedenki sta `public/assets/gallery/pisarna-oder.jpg` in `pisarna-oder.webp` (300 × 200). Vir je [KMŠ – Koncerti v Pisarni](https://www.klub-kms.si/dogodek/koncerti-v-pisarni/), neposredna slikovna povezava je evidentirana v `KMS-Foto-Paket/docs/fotografije.csv`. Ime fotografa ni potrjeno. Objava uporablja že evidentirano dovoljenje KMŠ.
