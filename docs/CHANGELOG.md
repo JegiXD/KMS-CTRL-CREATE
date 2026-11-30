@@ -2,6 +2,10 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## 2026-11-30 — Gradnja za Cloudflare Pages
+
+Codex je nastavil Vite osnovno pot glede na okolje Cloudflare Pages in popravil poti dekorativnih SVG-jev, da jih Vite razreši pri obeh gostovanjih.
+
 ## 2026-11-30 — Fotografija ob e-novicah
 
 Codex je domačemu odseku »Ostajajmo povezani« dodal obstoječo fotografijo občinstva Stand UP iz kataloga KMŠ in nalepko umestil ob fotografijo.

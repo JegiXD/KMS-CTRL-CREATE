@@ -140,6 +140,13 @@ Vite izpiše lokalni naslov. Za druge ukaze:
 
 Skriptov `npm test`, `npm run lint` ali enakovrednega avtomatiziranega testnega nabora projekt ne vsebuje. `npm run preview` ni produkcijsko gostovanje. Repozitorij vsebuje GitHub Actions workflow za GitHub Pages (`.github/workflows/deploy-pages.yml`), Vite pa je nastavljen na pot `/KMS-CTRL-CREATE/`. Po nastavitvi **Settings → Pages → GitHub Actions** in potisku na `main` bo predvideni URL `https://jegixd.github.io/KMS-CTRL-CREATE/`. Workflow v `dist/` doda tudi `404.html`, da neposredni obiski SPA-poti vrnejo aplikacijo.
 
+### Cloudflare Pages
+
+V Cloudflare Pages poveži GitHub repozitorij in izberi vejo `main`. Nastavi build command `npm run build`, izhodno mapo `dist` in pusti korensko mapo prazno. Cloudflare Pages nastavi okoljsko spremenljivko `CF_PAGES=1`, zato Vite izdela poti za koren domene. Lokalno jo lahko posnemaš z `CF_PAGES=1 npm run build`. GitHub Pages še naprej uporablja podpot `/KMS-CTRL-CREATE/`.
+
+Cloudflare gradnja uporablja privzeti SPA fallback za neposredne obiske poti, kot je `/pisarna`. Kopijo `404.html` ustvari ločen workflow za GitHub Pages.
+
+
 ## Posnetki zaslona
 
 V repozitoriju trenutno ni posnetkov aplikacije. Zato README ne kaže na neobstoječe datoteke. Po pridobitvi dovoljenja za ustvarjanje predogledov bi jih bilo mogoče dodati v `docs/screenshots/`; v tem izvodu predogledi niso ustvarjeni ali shranjeni.
