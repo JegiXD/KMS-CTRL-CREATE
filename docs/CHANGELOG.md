@@ -2,6 +2,10 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## 2026-12-01 — Objava prek Cloudflara
+
+Codex je na zahtevo uporabnika odstranil GitHub Actions workflow za GitHub Pages. Produkcijska objava poteka prek Cloudflara iz veje `main`.
+
 ## 2026-12-01 — Enotne puščice
 
 Codex je besedilne puščice na povezavah in v dekoraciji zamenjal z obstoječimi ikonami Lucide SVG, da mobilni brskalnik uporabi isto obliko.

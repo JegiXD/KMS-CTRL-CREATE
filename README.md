@@ -7,7 +7,7 @@ Odziven, interaktiven spletni prototip za predstavitev Kluba mariborskih študen
 | **Status** | Delujoč prototip; javna produkcijska objava ni potrjena |
 | **Avtor** | Tilen Jäger |
 | **Natečaj** | CTRL+CREATE 2026 |
-| **Živa predstavitev** | GitHub Pages je pripravljen; URL bo aktiven po javni objavi repozitorija in prvem workflowu |
+| **Živa predstavitev** | Objava prek Cloudflara iz veje `main` |
 | **GitHub** | [JegiXD/KMS-CTRL-CREATE](https://github.com/JegiXD/KMS-CTRL-CREATE) — vidnost repozitorija je treba nastaviti na javno |
 | **Predogled** | Posnetkov zaslona v repozitoriju ni |
 
@@ -138,13 +138,13 @@ Vite izpiše lokalni naslov. Za druge ukaze:
 | `npm run build` | Preverjanje TypeScript projekta in produkcijska gradnja v `dist/` |
 | `npm run preview` | Lokalni predogled zadnje produkcijske gradnje |
 
-Skriptov `npm test`, `npm run lint` ali enakovrednega avtomatiziranega testnega nabora projekt ne vsebuje. `npm run preview` ni produkcijsko gostovanje. Repozitorij vsebuje GitHub Actions workflow za GitHub Pages (`.github/workflows/deploy-pages.yml`), workflow pa Vite zgradi za pot `/KMS-CTRL-CREATE/`. Po nastavitvi **Settings → Pages → GitHub Actions** in potisku na `main` bo predvideni URL `https://jegixd.github.io/KMS-CTRL-CREATE/`. Workflow v `dist/` doda tudi `404.html`, da neposredni obiski SPA-poti vrnejo aplikacijo.
+Skriptov `npm test`, `npm run lint` ali enakovrednega avtomatiziranega testnega nabora projekt ne vsebuje. `npm run preview` ni produkcijsko gostovanje.
 
 ### Cloudflare Pages
 
-V Cloudflare Pages poveži GitHub repozitorij in izberi vejo `main`. Nastavi build command `npm run build`, izhodno mapo `dist` in pusti korensko mapo prazno. Privzeta gradnja izdela poti za koren domene. Workflow za GitHub Pages pri gradnji določi podpot `/KMS-CTRL-CREATE/`.
+V Cloudflare Pages poveži GitHub repozitorij in izberi vejo `main`. Nastavi build command `npm run build`, izhodno mapo `dist` in pusti korensko mapo prazno. Privzeta gradnja izdela poti za koren domene.
 
-Cloudflare gradnja uporablja privzeti SPA fallback za neposredne obiske poti, kot je `/pisarna`. Kopijo `404.html` ustvari ločen workflow za GitHub Pages.
+Cloudflare gradnja uporablja privzeti SPA fallback za neposredne obiske poti, kot je `/pisarna`.
 
 
 ### Cloudflare Workers
