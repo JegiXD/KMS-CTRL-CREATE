@@ -39,7 +39,7 @@ jobs:
         run: npm run typecheck
 
       - name: Build
-        run: npm run build
+        run: npm run build -- --base=/KMS-CTRL-CREATE/
 
       - name: Support direct SPA routes
         run: cp dist/index.html dist/404.html

@@ -2,6 +2,10 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## 2026-12-01 — Privzeta gradnja za koren domene
+
+Codex je osnovno pot za GitHub Pages prestavil v njegov workflow. Navaden ukaz `npm run build` pripravi datoteke za koren domene, ki ga uporablja Cloudflare.
+
 ## 2026-12-01 — Konfiguracija Cloudflare Workers
 
 Codex je dodal konfiguracijo Wrangler za statični `dist`, SPA poti in zahtevane nastavitve opazovanja. Navodila za gradnjo in objavo so v README.

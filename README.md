@@ -138,18 +138,18 @@ Vite izpiše lokalni naslov. Za druge ukaze:
 | `npm run build` | Preverjanje TypeScript projekta in produkcijska gradnja v `dist/` |
 | `npm run preview` | Lokalni predogled zadnje produkcijske gradnje |
 
-Skriptov `npm test`, `npm run lint` ali enakovrednega avtomatiziranega testnega nabora projekt ne vsebuje. `npm run preview` ni produkcijsko gostovanje. Repozitorij vsebuje GitHub Actions workflow za GitHub Pages (`.github/workflows/deploy-pages.yml`), Vite pa je nastavljen na pot `/KMS-CTRL-CREATE/`. Po nastavitvi **Settings → Pages → GitHub Actions** in potisku na `main` bo predvideni URL `https://jegixd.github.io/KMS-CTRL-CREATE/`. Workflow v `dist/` doda tudi `404.html`, da neposredni obiski SPA-poti vrnejo aplikacijo.
+Skriptov `npm test`, `npm run lint` ali enakovrednega avtomatiziranega testnega nabora projekt ne vsebuje. `npm run preview` ni produkcijsko gostovanje. Repozitorij vsebuje GitHub Actions workflow za GitHub Pages (`.github/workflows/deploy-pages.yml`), workflow pa Vite zgradi za pot `/KMS-CTRL-CREATE/`. Po nastavitvi **Settings → Pages → GitHub Actions** in potisku na `main` bo predvideni URL `https://jegixd.github.io/KMS-CTRL-CREATE/`. Workflow v `dist/` doda tudi `404.html`, da neposredni obiski SPA-poti vrnejo aplikacijo.
 
 ### Cloudflare Pages
 
-V Cloudflare Pages poveži GitHub repozitorij in izberi vejo `main`. Nastavi build command `npm run build`, izhodno mapo `dist` in pusti korensko mapo prazno. Cloudflare Pages nastavi okoljsko spremenljivko `CF_PAGES=1`, zato Vite izdela poti za koren domene. Lokalno jo lahko posnemaš z `CF_PAGES=1 npm run build`. GitHub Pages še naprej uporablja podpot `/KMS-CTRL-CREATE/`.
+V Cloudflare Pages poveži GitHub repozitorij in izberi vejo `main`. Nastavi build command `npm run build`, izhodno mapo `dist` in pusti korensko mapo prazno. Privzeta gradnja izdela poti za koren domene. Workflow za GitHub Pages pri gradnji določi podpot `/KMS-CTRL-CREATE/`.
 
 Cloudflare gradnja uporablja privzeti SPA fallback za neposredne obiske poti, kot je `/pisarna`. Kopijo `404.html` ustvari ločen workflow za GitHub Pages.
 
 
 ### Cloudflare Workers
 
-Za objavo prek Workers Builds uporabi `npm run build -- --base=/` kot ukaz gradnje in `npx wrangler deploy` kot ukaz objave. Datoteka `wrangler.jsonc` določa statično mapo `dist`, SPA obravnavo podstrani in nastavitve dnevnikov. Če obstoječi Worker v Cloudflare uporablja drugo ime, uskladi polje `name` v konfiguraciji z njegovim imenom.
+Za objavo prek Workers Builds uporabi `npm run build` kot ukaz gradnje in `npx wrangler deploy` kot ukaz objave. Datoteka `wrangler.jsonc` določa statično mapo `dist`, SPA obravnavo podstrani in nastavitve dnevnikov. Če obstoječi Worker v Cloudflare uporablja drugo ime, uskladi polje `name` v konfiguraciji z njegovim imenom.
 
 
 ## Posnetki zaslona
