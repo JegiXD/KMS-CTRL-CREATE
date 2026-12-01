@@ -147,6 +147,11 @@ V Cloudflare Pages poveži GitHub repozitorij in izberi vejo `main`. Nastavi bui
 Cloudflare gradnja uporablja privzeti SPA fallback za neposredne obiske poti, kot je `/pisarna`. Kopijo `404.html` ustvari ločen workflow za GitHub Pages.
 
 
+### Cloudflare Workers
+
+Za objavo prek Workers Builds uporabi `npm run build -- --base=/` kot ukaz gradnje in `npx wrangler deploy` kot ukaz objave. Datoteka `wrangler.jsonc` določa statično mapo `dist`, SPA obravnavo podstrani in nastavitve dnevnikov. Če obstoječi Worker v Cloudflare uporablja drugo ime, uskladi polje `name` v konfiguraciji z njegovim imenom.
+
+
 ## Posnetki zaslona
 
 V repozitoriju trenutno ni posnetkov aplikacije. Zato README ne kaže na neobstoječe datoteke. Po pridobitvi dovoljenja za ustvarjanje predogledov bi jih bilo mogoče dodati v `docs/screenshots/`; v tem izvodu predogledi niso ustvarjeni ali shranjeni.
