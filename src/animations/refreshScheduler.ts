@@ -10,7 +10,8 @@ export function requestScrollRefresh(owner: object) {
     timer = undefined;
     if (!pending.size) return;
     pending.clear();
-    ScrollTrigger.refresh();
+    // Let an active scroll finish before ScrollTrigger remeasures the page.
+    ScrollTrigger.refresh(true);
   }, 80);
 }
 export function cancelScrollRefresh(owner: object) {

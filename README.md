@@ -43,7 +43,7 @@ Anton je namenjen velikim naslovom, DM Sans tekočemu besedilu, Space Grotesk pa
 - **Fotografska zgodba:** dva kratka fotografska prehoda na domači strani uporabljata odzivno Bézierjevo pot in GSAP. Med projekti in članstvom je statični odsek Pisarna KMŠ.
 - **Premikanje fotografij:** gre za dejansko gibanje po ukrivljeni poti (v obliki uredniškega vala `~`), ne le za običajen statičen parallax. Postavitev, odmik in rotacija so prilagojeni manjšim zaslonom.
 - **Hover in navigacija:** fotografije, povezave, filtri in mobilni meni imajo odzive na interakcijo. Mobilni meni se upravlja z gumbom z `aria-expanded` in `aria-controls`, podpira Escape ter zapiranje ob navigaciji.
-- **Gladko drsenje:** Lenis je povezan z enim GSAP tickerjem. Ob `prefers-reduced-motion` se gladko drsenje izklopi.
+- **Gladko drsenje:** Lenis je povezan z enim GSAP tickerjem. Naprave s primarnim dotikom in obiskovalci z nastavitvijo `prefers-reduced-motion` uporabljajo izvorno drsenje brskalnika.
 - **Čiščenje:** `useGsapContext` omeji animacije na komponento, uporablja `matchMedia`, podpira media-query spremembe in odstrani sprožilce ob unmountu. Osvežitve meritev so združene prek `refreshScheduler.ts`.
 
 Pri `prefers-reduced-motion` so galerije statične, pin in animacijski prehodi se izklopijo, bistveno besedilo in kontrole pa ostanejo vidni. Dodatne podrobnosti in pretekli preizkusi so v [opisu prenove](docs/EDITORIAL_REDESIGN.md) in [optimizaciji animacij](docs/ANIMATION_UX_OPTIMIZATION.md).

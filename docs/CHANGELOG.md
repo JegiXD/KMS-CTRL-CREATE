@@ -2,6 +2,14 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## 2026-12-01 — Enotne puščice
+
+Codex je besedilne puščice na povezavah in v dekoraciji zamenjal z obstoječimi ikonami Lucide SVG, da mobilni brskalnik uporabi isto obliko.
+
+## 2026-12-01 — Drsenje na dotik
+
+Codex je za primarni dotik izključil Lenis in odložil ponovne meritve ScrollTriggerja do konca aktivnega drsenja. Povezave do odsekov uporablja izvorno drsenje brskalnika, pri menjavi strani pa ostane običajna ponastavitev položaja.
+
 ## 2026-12-01 — Manj ponavljanja pozivov za včlanitev
 
 Codex je uredil pozive na domači strani, članstvu, Pisarni in v nogi. Navigacijski gumb vodi na uradni obrazec, uvod domače strani vodi do projektov, predstavitev članstva pa do razlage na strani Članstvo. Gumb za obrazec je pod navodili na strani Članstvo.

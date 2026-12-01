@@ -1,6 +1,6 @@
 import { EditorialPhoto } from '../components/editorial/EditorialPhoto';
 import { Link } from 'react-router-dom';
-import { Clock, Facebook, Instagram, Mail, MapPin, Phone, Youtube } from 'lucide-react';
+import { Clock, Facebook, Instagram, Mail, MapPin, Phone, Youtube, ArrowUpRight } from 'lucide-react';
 import { clubContact, contactCheckedAt, contactSource, socials } from '../data/contact';
 import { buildContactMailto } from '../utils/contact';
 
@@ -22,8 +22,8 @@ export default function Contact() {
             <p><Phone size={18} aria-hidden="true" /><a href={clubContact.phoneHref}>{clubContact.phone}</a></p>
             <p className="helper">{clubContact.phoneContact}</p>
           </address>
-          <div className="contact-hours"><h3><Clock size={20} aria-hidden="true" /> Uradne ure</h3><dl>{clubContact.officeHours.map(row => <div key={row.days}><dt>{row.days}</dt><dd>{row.hours}</dd></div>)}</dl><p className="helper">Po objavi na <a href={contactSource} target="_blank" rel="noopener noreferrer">uradni strani KMŠ ↗</a>, pregledani <time dateTime={contactCheckedAt}>{new Date(contactCheckedAt).toLocaleDateString('sl-SI', { timeZone: 'UTC' })}</time>. Pred obiskom preveri morebitne spremembe pri klubu.</p></div>
-          <div className="contact-socials" aria-label="Uradna družbena omrežja"><a href={socials.instagram} target="_blank" rel="noopener noreferrer"><Instagram size={18} aria-hidden="true" /> Instagram ↗</a><a href={socials.facebook} target="_blank" rel="noopener noreferrer"><Facebook size={18} aria-hidden="true" /> Facebook ↗</a><a href={socials.youtube} target="_blank" rel="noopener noreferrer"><Youtube size={18} aria-hidden="true" /> YouTube ↗</a></div>
+          <div className="contact-hours"><h3><Clock size={20} aria-hidden="true" /> Uradne ure</h3><dl>{clubContact.officeHours.map(row => <div key={row.days}><dt>{row.days}</dt><dd>{row.hours}</dd></div>)}</dl><p className="helper">Po objavi na <a href={contactSource} target="_blank" rel="noopener noreferrer">uradni strani KMŠ <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a>, pregledani <time dateTime={contactCheckedAt}>{new Date(contactCheckedAt).toLocaleDateString('sl-SI', { timeZone: 'UTC' })}</time>. Pred obiskom preveri morebitne spremembe pri klubu.</p></div>
+          <div className="contact-socials" aria-label="Uradna družbena omrežja"><a href={socials.instagram} target="_blank" rel="noopener noreferrer"><Instagram size={18} aria-hidden="true" /> Instagram <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a><a href={socials.facebook} target="_blank" rel="noopener noreferrer"><Facebook size={18} aria-hidden="true" /> Facebook <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a><a href={socials.youtube} target="_blank" rel="noopener noreferrer"><Youtube size={18} aria-hidden="true" /> YouTube <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a></div>
         </div>
         <div className="contact-composer">
           <p className="eyebrow">OSNUTEK ZA TVOJ E-POŠTNI PROGRAM</p><h3>Pripravi sporočilo.</h3>
@@ -42,7 +42,7 @@ export default function Contact() {
           <p className="helper">Če nimaš nastavljenega e-poštnega programa, naslov <strong>{clubContact.email}</strong> prekopiraj v svojo spletno pošto.</p>
         </div>
       </section>
-      <section className="section white-section contact-newsletter"><p className="eyebrow">NOVICE KMŠ</p><h2>SPREMLJAJ <em>DOGAJANJE.</em></h2><p className="lead">Novosti najdeš na naših uradnih kanalih. Preveri tudi stanje prijav na e-novice.</p><Link className="pill" to="/newsletter">E-NOVICE / STANJE PRIJAV ↗</Link></section>
+      <section className="section white-section contact-newsletter"><p className="eyebrow">NOVICE KMŠ</p><h2>SPREMLJAJ <em>DOGAJANJE.</em></h2><p className="lead">Novosti najdeš na naših uradnih kanalih. Preveri tudi stanje prijav na e-novice.</p><Link className="pill" to="/newsletter">E-NOVICE / STANJE PRIJAV <ArrowUpRight className="inline-arrow" aria-hidden="true" /></Link></section>
     </>
   );
 }

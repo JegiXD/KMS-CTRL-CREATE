@@ -1,6 +1,6 @@
 import { EditorialPhoto } from '../components/editorial/EditorialPhoto';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, ArrowDown } from 'lucide-react';
 import { Reveal } from '../components/Reveal';
 import { SmartImage } from '../components/SmartImage';
 import { aboutContentCheckedAt, aboutSource, clubBodies, sectionLeads, team } from '../data/about';
@@ -13,9 +13,9 @@ export default function About() {
         <h1 id="about-title">LJUDJE.<br /><em>IDEJE. KMŠ.</em></h1>
         <p className="lead">Skupnost mladih, ki povezuje študentski Maribor in odpira prostor za znanje, ustvarjanje in skupna doživetja.</p>
         <nav className="about-jump-links" aria-label="Vsebina strani O nas">
-          <a className="text-link" href="#poslanstvo">POSLANSTVO ↓</a>
-          <a className="text-link" href="#ekipa">EKIPA ↓</a>
-          <a className="text-link" href="#organi">ORGANI DRUŠTVA ↓</a>
+          <a className="text-link" href="#poslanstvo">POSLANSTVO <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
+          <a className="text-link" href="#ekipa">EKIPA <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
+          <a className="text-link" href="#organi">ORGANI DRUŠTVA <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
         </nav>
         <EditorialPhoto image="cantusTogether" className="page-hero-photo" />
       </section>
@@ -36,7 +36,7 @@ export default function About() {
       <section id="ekipa" className="section white-section about-team" aria-labelledby="team-title">
         <div className="section-head">
           <div><p className="eyebrow">LJUDJE ZA SKUPNIMI IDEJAMI</p><h2 id="team-title">SPOZNAJ <em>EKIPO.</em></h2></div>
-          <a className="text-link" href={aboutSource} target="_blank" rel="noopener noreferrer">URADNA PREDSTAVITEV ↗</a>
+          <a className="text-link" href={aboutSource} target="_blank" rel="noopener noreferrer">URADNA PREDSTAVITEV <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a>
         </div>
         <p className="about-source-note">Sestava po uradni strani KMŠ, pregledani <time dateTime={aboutContentCheckedAt}>{new Date(aboutContentCheckedAt).toLocaleDateString('sl-SI', { timeZone: 'UTC' })}</time>.</p>
         <div className="team-grid">
@@ -71,7 +71,7 @@ export default function About() {
             </article>
           ))}
         </div>
-        <p className="helper">Vir imen in funkcij: <a href={aboutSource} target="_blank" rel="noopener noreferrer">uradna stran KMŠ – O nas ↗</a>. Podatki odražajo stanje javne objave ob pregledu.</p>
+        <p className="helper">Vir imen in funkcij: <a href={aboutSource} target="_blank" rel="noopener noreferrer">uradna stran KMŠ – O nas <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a>. Podatki odražajo stanje javne objave ob pregledu.</p>
       </section>
     </>
   );

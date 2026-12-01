@@ -11,13 +11,13 @@ export default function SmoothScroll() {
   const { pathname } = useLocation();
 
   useLayoutEffect(() => {
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const nativeScroll = window.matchMedia('(prefers-reduced-motion: reduce), (pointer: coarse)');
     let dispose = () => {};
 
     const configure = () => {
       dispose();
       dispose = () => {};
-      if (reducedMotion.matches) return;
+      if (nativeScroll.matches) return;
 
       const lenis = new Lenis({
         autoRaf: false,
@@ -58,9 +58,9 @@ export default function SmoothScroll() {
     };
 
     configure();
-    reducedMotion.addEventListener('change', configure);
+    nativeScroll.addEventListener('change', configure);
     return () => {
-      reducedMotion.removeEventListener('change', configure);
+      nativeScroll.removeEventListener('change', configure);
       dispose();
     };
   }, []);

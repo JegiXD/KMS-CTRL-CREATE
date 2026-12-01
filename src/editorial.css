@@ -32,6 +32,7 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 .pill { border-radius: 0; padding: 1rem 1.4rem; min-height: 52px; background: var(--deep-red); border-color: var(--deep-red); color: white; box-shadow: 4px 4px 0 var(--ink); transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s; }
 .pill:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); color: var(--deep-red); background: white; }
 .text-link { gap: 0.6rem; text-decoration-thickness: 1px; }
+.inline-arrow { display: inline-block; flex-shrink: 0; width: 1em; height: 1em; vertical-align: -0.125em; }
 .text-link svg, .editorial-event-index svg { transition: transform 0.25s; }
 .text-link:hover svg, .editorial-event-index a:hover svg { transform: translate(3px, -3px); }
 .section { position: relative; }

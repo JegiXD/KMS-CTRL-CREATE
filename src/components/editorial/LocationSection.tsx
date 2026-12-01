@@ -32,7 +32,7 @@ export default function LocationSection() {
           <div className="location-hours">
             <h3><Clock size={19} aria-hidden="true" /> Uradne ure KMŠ</h3>
             <dl>{clubContact.officeHours.map(row => <div key={row.days}><dt>{row.days}</dt><dd>{row.hours}</dd></div>)}</dl>
-            <p className="helper">Uradne ure kluba po <a href={contactSource} target="_blank" rel="noopener noreferrer">objavi KMŠ ↗</a>, preverjeni <time dateTime={contactCheckedAt}>{new Date(contactCheckedAt).toLocaleDateString('sl-SI', { timeZone: 'UTC' })}</time>. Pred obiskom preveri morebitne spremembe. To ni urnik lokala Pisarna.</p>
+            <p className="helper">Uradne ure kluba po <a href={contactSource} target="_blank" rel="noopener noreferrer">objavi KMŠ <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a>, preverjeni <time dateTime={contactCheckedAt}>{new Date(contactCheckedAt).toLocaleDateString('sl-SI', { timeZone: 'UTC' })}</time>. Pred obiskom preveri morebitne spremembe. To ni urnik lokala Pisarna.</p>
           </div>
         </div>
         <div className="location-map-panel" data-editorial-reveal>

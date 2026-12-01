@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react';
 import { EditorialPhoto } from '../components/editorial/EditorialPhoto';
 import { Link } from 'react-router-dom';
 import { contactSource, socials } from '../data/contact';
@@ -17,7 +18,7 @@ export default function Newsletter() {
           <p className="helper">Prijava v tem prototipu ni mogoča. Za sledenje novostim uporabi uradne kanale spodaj.</p>
         </div>
       </section>
-      <section className="section white-section newsletter-channels"><p className="eyebrow">DO TAKRAT SMO TUKAJ</p><h2>POVEŽI SE <em>S KMŠ.</em></h2><div className="participation-actions"><a className="pill" href={contactSource} target="_blank" rel="noopener noreferrer">URADNA STRAN KMŠ ↗</a><a className="text-link" href={socials.instagram} target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a><a className="text-link" href={socials.facebook} target="_blank" rel="noopener noreferrer">FACEBOOK ↗</a><Link className="text-link" to="/kontakt">KONTAKT ↗</Link></div></section>
+      <section className="section white-section newsletter-channels"><p className="eyebrow">DO TAKRAT SMO TUKAJ</p><h2>POVEŽI SE <em>S KMŠ.</em></h2><div className="participation-actions"><a className="pill" href={contactSource} target="_blank" rel="noopener noreferrer">URADNA STRAN KMŠ <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a><a className="text-link" href={socials.instagram} target="_blank" rel="noopener noreferrer">INSTAGRAM <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a><a className="text-link" href={socials.facebook} target="_blank" rel="noopener noreferrer">FACEBOOK <ArrowUpRight className="inline-arrow" aria-hidden="true" /></a><Link className="text-link" to="/kontakt">KONTAKT <ArrowUpRight className="inline-arrow" aria-hidden="true" /></Link></div></section>
     </>
   );
 }

@@ -1,5 +1,5 @@
 import { EditorialPhoto } from '../components/editorial/EditorialPhoto';
-import { ArrowUpRight, Mail } from 'lucide-react';
+import { ArrowUpRight, Mail, ArrowDown } from 'lucide-react';
 import { MembershipLink } from '../components/MembershipLink';
 import { ideasInfoUrl, membershipInfoUrl, opportunities } from '../data/participation';
 
@@ -9,7 +9,7 @@ export default function Opportunities() {
       <section className="page-hero has-photo participation-hero" aria-labelledby="opportunities-title">
         <p className="eyebrow">05 / PRILOŽNOSTI</p><h1 id="opportunities-title">TVOJA IDEJA.<br /><em>SKUPNA ZGODBA.</em></h1>
         <p className="lead">Organiziraj, ustvarjaj ali predlagaj nekaj novega. Izberi način, kako bi želel sodelovati z ekipo KMŠ.</p>
-        <div className="participation-actions"><a className="pill" href="#nacini-sodelovanja">NAJDI SVOJ NAČIN ↓</a><MembershipLink label="ŽELIM SE VČLANITI" className="text-link membership-text-link" /></div>
+        <div className="participation-actions"><a className="pill" href="#nacini-sodelovanja">NAJDI SVOJ NAČIN <ArrowDown className="inline-arrow" aria-hidden="true" /></a><MembershipLink label="ŽELIM SE VČLANITI" className="text-link membership-text-link" /></div>
         <EditorialPhoto image="kreativa" className="page-hero-photo" />
       </section>
       <section id="nacini-sodelovanja" className="section opportunities-section" aria-labelledby="ways-title">
