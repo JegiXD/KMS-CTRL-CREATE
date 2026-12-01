@@ -2,6 +2,10 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## 2026-12-01 — Manj ponavljanja pozivov za včlanitev
+
+Codex je uredil pozive na domači strani, članstvu, Pisarni in v nogi. Navigacijski gumb vodi na uradni obrazec, uvod domače strani vodi do projektov, predstavitev članstva pa do razlage na strani Članstvo. Gumb za obrazec je pod navodili na strani Članstvo.
+
 ## 2026-12-01 — Privzeta gradnja za koren domene
 
 Codex je osnovno pot za GitHub Pages prestavil v njegov workflow. Navaden ukaz `npm run build` pripravi datoteke za koren domene, ki ga uporablja Cloudflare.

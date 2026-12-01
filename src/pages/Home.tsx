@@ -7,7 +7,7 @@ import { clubContact } from '../data/contact';
 import { DoodleLayer } from '../components/editorial/Graphics';
 import { EditorialPhoto } from '../components/editorial/EditorialPhoto';
 import WaveGallery from '../components/editorial/WaveGallery';
-import { events, membershipUrl, news } from '../data/content';
+import { events, news } from '../data/content';
 import { useGsapContext } from '../hooks/useGsapContext';
 import { revealEditorial } from '../animations/textReveals';
 
@@ -41,7 +41,7 @@ export default function Home() {
       </div>
       <EditorialPhoto image="pisarna" className="pisarna-preview-photo" />
     </section>
-    <section className="section editorial-membership" aria-labelledby="home-membership-title"><div data-editorial-reveal><p className="eyebrow">04 / TVOJ PROSTOR JE TUKAJ</p><h2 id="home-membership-title">POSTANI<br />DEL <span>ZGODBE.</span></h2><p className="lead">Nova poznanstva. Skupne izkušnje. Prostor za tvoje ideje. Pridruži se Klubu mariborskih študentov.</p><a className="pill" href={membershipUrl} target="_blank" rel="noopener noreferrer">ODPRI URADNI OBRAZEC <ArrowUpRight size={18} aria-hidden="true" /></a><Link to="/clanstvo" className="text-link">KAJ MI PRINESE ČLANSTVO? ↗</Link></div><div className="membership-collage"><EditorialPhoto image="cantusTogether" /><span className="editorial-sticker">TI + MI<br />= KMŠ</span></div></section>
+    <section className="section editorial-membership" aria-labelledby="home-membership-title"><div data-editorial-reveal><p className="eyebrow">04 / TVOJ PROSTOR JE TUKAJ</p><h2 id="home-membership-title">POSTANI<br />DEL <span>ZGODBE.</span></h2><p className="lead">Nova poznanstva. Skupne izkušnje. Prostor za tvoje ideje. Pridruži se Klubu mariborskih študentov.</p><Link to="/clanstvo" className="pill">KAJ MI PRINESE ČLANSTVO? <ArrowUpRight size={18} aria-hidden="true" /></Link></div><div className="membership-collage"><EditorialPhoto image="cantusTogether" /><span className="editorial-sticker">TI + MI<br />= KMŠ</span></div></section>
     <section className="section editorial-opportunities" aria-labelledby="home-opportunities-title"><div data-editorial-reveal><p className="eyebrow">05 / OD MISLI DO AKCIJE</p><h2 id="home-opportunities-title">IMAŠ IDEJO?<br /><em>PRINESI JO.</em></h2><p className="lead">Aktivizem, predlaganje idej ali sodelovanje pri projektih. Izberi svojo pot in jo dogovori z ekipo.</p><Link className="pill" to="/priloznosti">NAJDI SVOJO VLOGO <ArrowUpRight size={18} aria-hidden="true" /></Link></div><div className="opportunity-poster" aria-hidden="true"><span>RAZMIŠLJAJ.</span><span>USTVARJAJ.</span><span>SODELUJ. ↗</span><small>TVOJA IDEJA IMA PROSTOR.</small></div></section>
     <section className="section editorial-news" aria-labelledby="home-news-title"><div className="section-head" data-editorial-reveal><div><p className="eyebrow">06 / IZ KLUBA</p><h2 id="home-news-title">NA <em>TEKOČEM.</em></h2></div><Link to="/novice" className="text-link">VSE NOVICE ↗</Link></div><div className="news-list">{news.map(n => <a href={n.url} target="_blank" rel="noopener noreferrer" key={n.title}><span>{n.date}</span><strong>{n.title}</strong><ArrowUpRight aria-hidden="true" /></a>)}</div><p className="helper">Arhivske objave iz septembra 2026. Za aktualne informacije spremljaj uradne kanale KMŠ.</p></section>
     <section className="section editorial-newsletter" aria-labelledby="home-newsletter-title">

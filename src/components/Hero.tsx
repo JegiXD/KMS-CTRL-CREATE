@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
-import { membershipUrl } from '../data/content';
 import { useGsapContext } from '../hooks/useGsapContext';
 import { heroAnimations } from '../animations/heroAnimations';
 import { DoodleLayer } from './editorial/Graphics';
@@ -21,6 +20,6 @@ export default function Hero() {
       <DoodleLayer className="hero-doodle" />
       <span className="hero-side-label" data-hero-decor>GLASBA / KULTURA / SKUPNOST</span>
     </div>
-    <div className="hero-editorial-bottom"><p data-hero-copy>Za večere, ki nas povežejo.<br />Za ideje, ki nas premaknejo.<br />Študentski Maribor ustvarjamo skupaj.</p><a data-hero-copy className="pill" href={membershipUrl} target="_blank" rel="noopener noreferrer">POSTANI DEL KMŠ <ArrowUpRight size={19} aria-hidden="true" /></a><Link className="text-link" to="/dogodki">RAZIŠČI PROJEKTE <ArrowUpRight size={18} aria-hidden="true" /></Link><a className="hero-scroll" href="#napovednik" data-hero-copy><span>ZGODBA SE NADALJUJE</span><ArrowDown size={20} aria-hidden="true" /></a></div>
+    <div className="hero-editorial-bottom"><p data-hero-copy>Za večere, ki nas povežejo.<br />Za ideje, ki nas premaknejo.<br />Študentski Maribor ustvarjamo skupaj.</p><Link className="pill" to="/dogodki">RAZIŠČI PROJEKTE <ArrowUpRight size={18} aria-hidden="true" /></Link><a className="hero-scroll" href="#napovednik" data-hero-copy><span>ZGODBA SE NADALJUJE</span><ArrowDown size={20} aria-hidden="true" /></a></div>
   </section>;
 }

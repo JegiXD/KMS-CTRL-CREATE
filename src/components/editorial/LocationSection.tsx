@@ -16,11 +16,11 @@ export default function LocationSection() {
 
   return (
     <section id="lokacija" className="section location-section" ref={root} aria-labelledby="location-title">
-      <div className="location-heading" data-editorial-reveal>
-        <p className="eyebrow">KMŠ / V ŽIVO</p>
-        <h2 id="location-title">VIDIMO SE<br /><em>V PISARNI.</em></h2>
-      </div>
       <div className="location-layout">
+        <div className="location-heading" data-editorial-reveal>
+          <p className="eyebrow">KMŠ / V ŽIVO</p>
+          <h2 id="location-title">VIDIMO SE<br /><em>V PISARNI.</em></h2>
+        </div>
         <div className="location-info" data-editorial-reveal>
           <address className="location-address">
             <MapPin size={26} aria-hidden="true" />

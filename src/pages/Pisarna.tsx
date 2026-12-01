@@ -39,7 +39,7 @@ export default function Pisarna() {
       <section className="section white-section" aria-labelledby="pisarna-membership">
         <h2 id="pisarna-membership">ČLANSTVO <em>V KMŠ.</em></h2>
         <p className="lead">Preveri pogoje za članstvo v Klubu mariborskih študentov in odpri uradno prijavnico.</p>
-        <Link className="pill" to="/clanstvo">Več o članstvu <ArrowUpRight size={18} aria-hidden="true" /></Link>
+        <Link className="text-link" to="/clanstvo">Več o članstvu <ArrowUpRight size={18} aria-hidden="true" /></Link>
       </section>
       <LocationSection />
     </>

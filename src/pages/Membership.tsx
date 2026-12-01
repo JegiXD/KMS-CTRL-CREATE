@@ -10,8 +10,7 @@ export default function Membership() {
         <p className="eyebrow">04 / ČLANSTVO</p>
         <h1 id="membership-title">TVOJE MESTO<br /><em>JE MED NAMI.</em></h1>
         <p className="lead">Za študente in dijake, ki želijo nova poznanstva, izkušnje in skupna doživetja. Postani del KMŠ.</p>
-        <div className="participation-actions"><MembershipLink /><a className="text-link" href="#ugodnosti">KAJ MI PRINESE ČLANSTVO? ↓</a></div>
-        <p className="helper">Odpre se uradni obrazec na studentski-klubi.si v novem zavihku.</p>
+        <div className="participation-actions"><a className="text-link" href="#ugodnosti">KAJ MI PRINESE ČLANSTVO? ↓</a></div>
         <EditorialPhoto image="cantusStage" className="page-hero-photo" />
       </section>
       <section id="ugodnosti" className="section membership-benefits" aria-labelledby="benefits-title">
@@ -32,7 +31,7 @@ export default function Membership() {
           <li><span aria-hidden="true">02</span><div><h3>Preveri navodila in izbiro kluba.</h3><p>Preberi pogoje ter podatke izpolni v uradnem obrazcu.</p></div></li>
           <li><span aria-hidden="true">03</span><div><h3>Sledi nadaljnjim navodilom.</h3><p>Za zaključek prijave upoštevaj navodila obrazca. Za pomoč se obrni na KMŠ.</p></div></li>
         </ol>
-        <div className="participation-actions"><MembershipLink /><a className="text-link" href="mailto:info@klub-kms.si?subject=Vprašanje%20o%20članstvu%20v%20KMŠ">VPRAŠANJE O ČLANSTVU? PIŠI NAM ↗</a></div>
+        <div className="participation-actions"><MembershipLink label="ODPRI URADNI OBRAZEC" /><a className="text-link" href="mailto:info@klub-kms.si?subject=Vprašanje%20o%20članstvu%20v%20KMŠ">VPRAŠANJE O ČLANSTVU? PIŠI NAM ↗</a></div>
       </section>
       <section className="section participation-end" aria-labelledby="membership-active-title">
         <div><p className="eyebrow">ŽELIŠ TUDI USTVARJATI?</p><h2 id="membership-active-title">PRINESI <em>SVOJO IDEJO.</em></h2><p className="lead">Članstvo in aktivno sodelovanje sta različni poti. Razišči aktivizem, predlaganje idej in sodelovanje pri projektih.</p></div>

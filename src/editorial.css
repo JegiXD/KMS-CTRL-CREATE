@@ -132,7 +132,6 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 .editorial-membership { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3vw; align-items: center; color: var(--ink); background: var(--secondary); border-block: 1px solid var(--deep-red); }
 .editorial-membership h2 { font-size: clamp(3.5rem, 7.9vw, 8rem); }
 .editorial-membership h2 span { color: var(--deep-red); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.08em; }
-.editorial-membership > div > .text-link { display: flex; width: fit-content; margin-top: 1.5rem; }
 .membership-collage { position: relative; padding-block: 3rem; }
 .membership-collage .editorial-photo { transform: rotate(8deg); }
 .membership-collage .smart-image { aspect-ratio: 0.92; }
