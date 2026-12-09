@@ -11,7 +11,7 @@ export default function Contact() {
         <p className="eyebrow">06 / KONTAKT</p><h1 id="contact-title">ZAČNIMO<br /><em>POGOVOR.</em></h1>
         <p className="lead">Za vprašanja, ideje in sodelovanje. Poišči nas v Mariboru, pokliči ali pripravi e-poštno sporočilo.</p>
         <a className="pill" href={`mailto:${clubContact.email}`}>ODPRI E-POŠTO <Mail size={18} aria-hidden="true" /></a>
-        <EditorialPhoto image="pisarna" className="page-hero-photo" />
+        <EditorialPhoto image="dobrodelnost" className="page-hero-photo" />
       </section>
       <section className="section contact-grid contact-details" aria-labelledby="contact-details-title">
         <div>

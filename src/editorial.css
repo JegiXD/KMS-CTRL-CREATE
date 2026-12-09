@@ -53,8 +53,19 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 /* Photography is paper, not a collection of identical UI cards. */
 .editorial-photo { margin: 0; background: white; padding: 0.5rem 0.5rem 0; color: var(--ink); border: 1px solid rgb(23 23 23 / 16%); }
 .editorial-photo .smart-image { width: 100%; aspect-ratio: 3 / 2; }
-.editorial-photo img { filter: grayscale(1); transition: transform 0.3s, filter 0.3s; }
-.editorial-photo:hover img { filter: grayscale(0); transform: scale(1.025); }
+:is(.editorial-photo, .project-card, .about-person, .section-lead) .smart-image img {
+  transition: transform 0.3s, filter 0.3s;
+}
+
+@media (hover: hover) {
+  :is(.editorial-photo, .project-card):hover .smart-image img { filter: grayscale(0); }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :is(.editorial-photo, .project-card, .about-person, .section-lead):hover .smart-image img {
+    transform: scale(1.025);
+  }
+}
 .editorial-photo figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 0.75rem; padding: 0.65rem 0.15rem; font-size: 0.625rem; line-height: 1.5; }
 .editorial-photo figcaption a { text-decoration: underline; }
 .editorial-sticker { display: inline-flex; align-items: center; justify-content: center; padding: 1.1rem 1.5rem; background: var(--navy); color: white; font: 700 0.8rem/1.35 'Space Grotesk', sans-serif; letter-spacing: 0.025em; text-align: center; transform: rotate(-7deg); }
@@ -214,7 +225,6 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 .project-card-content { padding: 1.5rem 0 0; }
 .project-card h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.5rem, 4.5vw, 4.5rem); text-transform: uppercase; }
 .project-card:hover h3, .project-card:focus-within h3 { color: var(--deep-red); }
-.project-card:hover img { transform: scale(1.035); filter: grayscale(0); }
 .project-card:hover .text-link svg { transform: translate(3px, -3px); }
 .project-card .event-meta { color: var(--deep-red); }
 .filters button { border-radius: 0; border-color: var(--ink); background: transparent; }
@@ -449,9 +459,6 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 @media (min-width: 768px) and (max-width: 1279px) {
   .wave-main .wave-stage { height: clamp(30rem, 60svh, 38rem); min-height: 0; }
 }
-@media (hover: none) {
-  .editorial-photo:hover img, .project-card:hover img { filter: grayscale(1); transform: none; }
-}
 @media (prefers-reduced-motion: reduce) {
   .wave-stage, .wave-main .wave-stage { height: auto; min-height: 0; max-height: none; }
 }
@@ -508,7 +515,7 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 .pisarna-preview { background: var(--surface); }
 .pisarna-preview-photo { width: min(94%, 36rem); justify-self: center; transform: rotate(3deg); }
 .pisarna-preview-photo .smart-image { aspect-ratio: 1280 / 853; }
-.pisarna-preview-photo img { object-fit: contain; transform: none; }
+.pisarna-preview-photo img { object-fit: contain; }
 .pisarna-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
 .project-card[id] { scroll-margin-top: calc(var(--header-height) + 1rem); }
 
@@ -526,7 +533,7 @@ h1 em, h2 em { font-style: normal; color: var(--primary); }
 .pisarna-hero .lead { font-size: clamp(1.15rem, 2.1vw, 1.6rem); }
 .pisarna-hero > .editorial-photo { width: 92%; justify-self: center; transform: rotate(3deg); }
 .pisarna-hero > .editorial-photo .smart-image { aspect-ratio: 1280 / 853; }
-.pisarna-hero > .editorial-photo img { object-fit: contain; transform: none; }
+.pisarna-hero > .editorial-photo img { object-fit: contain; }
 
 .pisarna-spread > .editorial-photo {
   width: 94%;
