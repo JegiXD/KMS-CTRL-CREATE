@@ -25,7 +25,7 @@ Sem Tilen Jäger. Določil sem smer prenove in usmerjal spremembe. Za spletno st
 - [x] Pregledal sem vsebine in preveril dostop do domače strani, podstrani Pisarna ter datoteke JavaScript na objavljeni različici.
 - [x] Preveril sem mobilno drsenje in povezavo do števcev v brskalniški emulaciji.
 - [x] Zahteve in rok sem primerjal z izvirnim briefom.
-- [ ] Opravim končni preizkus objavljene različice na fizičnem telefonu.
-- [ ] Pošljem prijavo oziroma projekt po kanalu za oddajo.
+- [x] Opravil sem končni preizkus objavljene različice na fizičnem telefonu.
+- [x] Projekt sem poslal po kanalu za oddajo.
 
 Izvirni brief določa rok za oddajo **14. december 2026**.
