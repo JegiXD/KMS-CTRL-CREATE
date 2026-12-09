@@ -21,8 +21,11 @@ Sem Tilen Jäger. Določil sem smer prenove in usmerjal spremembe. Za spletno st
 ## Pred oddajo
 
 - [x] Pripravil sem opis projekta, dokumentacijo in povezavo do spletne predstavitve.
-- [ ] Preverim dostop do predstavitve in repozitorija z vidika ocenjevalca.
-- [ ] Na različici za oddajo še enkrat preverim vsebine, povezave in delovanje na telefonu.
-- [ ] Zahteve in rok primerjam z izvirnim briefom ter pošljem prijavo.
+- [x] Preveril sem, da sta spletna predstavitev in repozitorij dosegljiva brez prijave.
+- [x] Pregledal sem vsebine in preveril dostop do domače strani, podstrani Pisarna ter datoteke JavaScript na objavljeni različici.
+- [x] Preveril sem mobilno drsenje in povezavo do števcev v brskalniški emulaciji.
+- [x] Zahteve in rok sem primerjal z izvirnim briefom.
+- [ ] Opravim končni preizkus objavljene različice na fizičnem telefonu.
+- [ ] Pošljem prijavo oziroma projekt po kanalu za oddajo.
 
-V projektnih zapiskih je naveden rok **14. december 2026**. Izvirni PDF brief v repozitoriju manjka, zato rok in zahteve še potrebujejo potrditev v izvirniku.
+Izvirni brief določa rok za oddajo **14. december 2026**.
