@@ -1,4 +1,4 @@
-# KMŠ Editorial
+# KMS-CTRL-CREATE
 
 **[Odpri spletno predstavitev](https://kms-ctrl-create.tilen-jeger.workers.dev)**
 

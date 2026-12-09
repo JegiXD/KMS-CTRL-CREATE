@@ -1,4 +1,4 @@
-# KMŠ editorial redesign — izvedbeni načrt
+# KMS-CTRL-CREATE — načrt uredniške prenove
 
 Tu sem zapisal prvotni načrt uredniške prenove, od tipografije in fotografij do gibanja in preverjanja na različnih zaslonih.
 

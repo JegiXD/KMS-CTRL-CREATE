@@ -1,6 +1,6 @@
 # CTRL+CREATE 2026 — predstavitev projekta
 
-**KMŠ Editorial – Interaktivna spletna podoba Kluba mariborskih študentov**
+**KMS-CTRL-CREATE – Interaktivna spletna podoba Kluba mariborskih študentov**
 
 [Spletna predstavitev](https://kms-ctrl-create.tilen-jeger.workers.dev) · [Izvorna koda](https://github.com/JegiXD/KMS-CTRL-CREATE) · [Lokalni zagon](../README.md#lokalni-zagon)
 
