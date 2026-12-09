@@ -1,5 +1,8 @@
 # Viri gradiv in navedbe
 
+Tu sem zbral vire fotografij, logotipa in drugih gradiv ter zapisal, kaj vem o dovoljenjih za uporabo.
+
+
 Ta dokument opisuje gradiva, vključena v prototip. Navedba vira sama po sebi ne pomeni prenosa avtorskih pravic ali lastništva.
 
 ## Fotografije KMŠ in dovoljenje

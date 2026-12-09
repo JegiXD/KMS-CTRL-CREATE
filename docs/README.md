@@ -1,5 +1,8 @@
 # Kazalo dokumentacije
 
+Tu sem zbral opis za oddajo, vire, tehnične zapiske in zgodovino sprememb. Za kratek uvod v projekt glej [glavni README](../README.md).
+
+
 ## Trenutni dokumenti
 
 - [Glavni README](../README.md) — opis prototipa, strani, tehnologij, lokalni zagon in omejitve.

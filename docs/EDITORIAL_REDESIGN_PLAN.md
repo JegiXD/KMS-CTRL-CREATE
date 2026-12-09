@@ -1,5 +1,8 @@
 # KMŠ editorial redesign — izvedbeni načrt
 
+Tu sem zapisal prvotni načrt uredniške prenove, od tipografije in fotografij do gibanja in preverjanja na različnih zaslonih.
+
+
 ## Analiza (4. 11. 2026)
 Obstoječi React 19 / TypeScript / Vite projekt ima osem poti in 404: /, /o-nas, /dogodki, /novice, /clanstvo, /priloznosti, /kontakt, /newsletter. Layout, SmartImage, Reveal, EventStatistics, podatki o organih, kategorije, mailto, uradna včlanitev in neaktivni newsletter so ponovno uporabni. Lenis poganja en GSAP ticker; ScrollStory ima en odziven pin in matchMedia cleanup. Fotografije: osem preverjenih projektov (JPEG/WebP), trije barvni portreti; 155 prenesenih izvirnikov ostaja v KMS-Foto-Paket, samodejne kategorije niso zanesljive. Logo/favikoni so lokalni, ohranjeni.
 

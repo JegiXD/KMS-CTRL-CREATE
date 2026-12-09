@@ -2,11 +2,9 @@
 
 ## Avtorstvo projekta
 
-**Avtor: Tilen Jäger.**
+Sem **Tilen Jäger**. Določil sem cilj prenove, izbral oblikovno smer in določil, kako obiskovalec pride do projektov, članstva in drugih informacij. Pregledoval sem rezultate in usmerjal naslednje spremembe.
 
-Tilen Jäger je vodil projektno usmeritev za spletno podobo KMŠ, opredelil cilje in uporabniške poti, izbiral oziroma potrjeval vizualno smer ter skozi povratne informacije usmerjal iterativne spremembe. Projektna dokumentacija in zgodovina pogovorov podpirata njegovo vlogo pri zasnovi, odločanju, pregledu rezultatov in potrditvah. Ne trdimo, da je osebno napisal vsako komponento ali vsako vrstico izvorne kode.
-
-Izvedba je bila podprta z AI-orodji. Prispevek AI pri generiranju in urejanju kode ne nadomešča avtorjevega vodenja projekta ali pregleda rezultatov. Končni opis avtorstva in oddaje mora avtor pred prijavo pregledati ter po potrebi dopolniti skladno s pravili natečaja.
+Pri zasnovi, izvedbi kode, preverjanju in dokumentaciji sem uporabljal AI-orodja. Spodaj sem zapisal vlogo vsakega orodja glede na projektne zapiske in zgodovino kode.
 
 ## Uporaba umetne inteligence pri razvoju
 

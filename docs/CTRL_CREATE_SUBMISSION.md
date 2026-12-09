@@ -1,44 +1,28 @@
 # CTRL+CREATE 2026 — predstavitev projekta
 
-## Naslov projekta
-
 **KMŠ Editorial – Interaktivna spletna podoba Kluba mariborskih študentov**
+
+[Spletna predstavitev](https://kms-ctrl-create.tilen-jeger.workers.dev) · [Izvorna koda](https://github.com/JegiXD/KMS-CTRL-CREATE) · [Lokalni zagon](../README.md#lokalni-zagon)
 
 ## Ideja projekta
 
-Spletna podoba Kluba mariborskih študentov je zasnovana kot interaktivna digitalna revija o mladih, glasbi in skupnosti v Mariboru. Izhodišče je vprašanje, kako obiskovalcu hitro in privlačno predstaviti, kaj KMŠ počne in kako se lahko vključi. Namesto dolgega seznama informacij ga spletna stran vodi od uvodne predstavitve skozi ljudi, projekte in novice do članstva ter konkretnih možnosti sodelovanja.
+Za natečaj CTRL+CREATE sem pripravil predlog prenove spletne strani Kluba mariborskih študentov. Zanimalo me je, kako lahko nekdo, ki KMŠ obišče prvič, hitro izve, kaj klub počne, kako se lahko včlani in kje se lahko pridruži dogajanju.
 
-Eksperimentalni uredniški koncept uporablja veliko tipografijo, asimetrične fotografske postavitve, izvirne ročne SVG-poteze in prepoznavno rdečo identiteto KMŠ na toplih svetlih podlagah. Fotografije resničnih projektov povezujejo glasbo, ustvarjanje, druženje in dobrodelnost; njihovi viri so navedeni v projektu. Scroll zgodba po Bézierjevi poti spremeni drsenje v del pripovedi: fotografije se premikajo iz leve proti desni in nazaj, sekcije pa se vizualno nadaljujejo druga v drugo.
+Stran sem zasnoval kot študentsko digitalno revijo. Uporabil sem veliko tipografijo, rdeče poudarke, fotografije iz gradiva KMŠ in kratke fotografske prehode. Z uvoda lahko obiskovalec odpre pregled projektov in jih filtrira po kategorijah. Pisarni sem namenil svojo stran z opisom prostora, fotografijami, zemljevidom in povezavo za pot. Na strani O nas sem predstavil ekipo in organe kluba, v novicah pa zbral arhivske objave.
 
-Navigacija ohranja ločene poti do predstavitve kluba in organov, projektov, arhivskih novic, članstva, priložnosti, kontakta in e-novic. Filtri pomagajo pri odkrivanju projektov, članstvo vodi na uradni obrazec, kontakt pa pripravi e-poštni osnutek. E-novice so jasno označene kot neaktivna demonstracija. Odzivna postavitev prilagodi fotografsko zgodbo različnim zaslonom, nastavitev zmanjšanega gibanja pa zamenja animacije s statično postavitvijo. Cilj je sodobna predstavitev, ki pokaže KMŠ kot prostor, kjer mladi ideje spremenijo v skupna doživetja.
+Gumb za včlanitev vodi na uradni obrazec KMŠ. Kontaktni obrazec pripravi e-poštni osnutek, prijava na e-novice pa je prikazana kot neaktivna demonstracija. Postavitev sem prilagodil tudi telefonom. Ob vključeni nastavitvi za zmanjšano gibanje se fotografije prikažejo statično.
 
-*Opis ima 191 besed; pred oddajo ga avtor lahko prilagodi pravilom natečaja.*
+Z obliko sem želel prenesti občutek študentskega dogajanja v Mariboru in hkrati obiskovalcu olajšati naslednji korak, od ogleda projekta do obiska Pisarne ali včlanitve.
 
-## Uporabljena orodja
+## Orodja in avtorstvo
 
-- **Razvoj:** React, TypeScript, Vite, React Router, CSS.
-- **Animacije:** GSAP, ScrollTrigger, MotionPathPlugin in Lenis.
-- **Ikone:** Lucide React.
-- **AI-podpora:** ChatGPT in OpenAI Codex sta dokumentirana v projektnih zapiskih; GitHub Copilot je naveden v zgodovini in kot soavtor v metapodatkih dveh commitov. Natančen obseg je razčlenjen v [AUTHORSHIP.md](AUTHORSHIP.md).
-- **Različice kode:** Git in zasebni GitHub repozitorij.
+Sem Tilen Jäger. Določil sem smer prenove in usmerjal spremembe. Za spletno stran sem uporabil React, TypeScript, Vite, React Router, CSS, GSAP, Lenis in Lucide. Pri razvoju sem uporabljal ChatGPT in Codex, v zgodnejših korakih pa je v zgodovini projekta zabeležen tudi GitHub Copilot. [Podrobnosti o avtorstvu in AI](AUTHORSHIP.md) · [Viri fotografij](PHOTO_IMPORT.md)
 
-## Dostop do predstavitve
+## Pred oddajo
 
-- **Javna predstavitev:** [DODAJ JAVNI DEMO URL PRED ODDAJO] — trenutno ni potrjene javne objave.
-- **Izvorna koda:** [JegiXD/KMS-CTRL-CREATE](https://github.com/JegiXD/KMS-CTRL-CREATE) — zaseben repozitorij, dostop je omejen.
-- **Lokalni zagon:** glej navodila v [glavnem README](../README.md#namestitev-in-lokalni-razvoj).
+- [x] Pripravil sem opis projekta, dokumentacijo in povezavo do spletne predstavitve.
+- [ ] Preverim dostop do predstavitve in repozitorija z vidika ocenjevalca.
+- [ ] Na različici za oddajo še enkrat preverim vsebine, povezave in delovanje na telefonu.
+- [ ] Zahteve in rok primerjam z izvirnim briefom ter pošljem prijavo.
 
-## Kontrolni seznam za oddajo
-
-- [x] Delujoč lokalni interaktivni prototip z osmimi potmi in stranjo 404.
-- [x] Osnovne vsebine: KMŠ, ekipa in organi, projekti, novice, članstvo, priložnosti, kontakt in e-novice.
-- [x] Opis projekta v obsegu 150–300 besed.
-- [x] Uporabljene tehnologije in AI-podpora dokumentirani.
-- [x] Osnovna odzivnost, navigacija s tipkovnico in obravnava reduced motion so implementirane.
-- [ ] Javni demo URL je objavljen in dostopen ocenjevalcem.
-- [ ] Končna različica je preverjena na fizičnih mobilnih napravah in dodatnih brskalnikih.
-- [ ] Končni pregled vseh vsebin, povezav in dostopnosti za točno različico oddaje je opravljen.
-- [ ] Izvirni PDF natečajnega briefa je primerjan z rešitvijo.
-- [ ] Oddaja je dejansko poslana.
-
-Projektna dokumentacija navaja rok **14. december 2026**. Izvirni PDF brief ni priložen repozitoriju, zato datum in zahteve niso neodvisno preverjeni glede na uradni dokument.
+V projektnih zapiskih je naveden rok **14. december 2026**. Izvirni PDF brief v repozitoriju manjka, zato rok in zahteve še potrebujejo potrditev v izvirniku.

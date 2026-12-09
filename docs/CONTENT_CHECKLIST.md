@@ -1,5 +1,8 @@
 # KONTROLNI SEZNAM IZ PDF BRIEFA
 
+S tem seznamom spremljam, katere vsebine sem vključil in kaj moram še preveriti pred oddajo. Temelji na projektnem povzetku. Izvirni PDF brief v repozitoriju manjka.
+
+
 - [x] Domača stran s predstavitvijo KMŠ
 - [x] Predstavitev kluba in ekipe po preverjenem uradnem viru (korak 06)
 - [x] Poimenska sestava Upravnega odbora, Nadzorne komisije in Častnega razsodišča po pregledani uradni strani (4. 11. 2026; `ABOUT_AND_SOURCES.md`)

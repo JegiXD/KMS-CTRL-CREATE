@@ -1,5 +1,8 @@
 # 07 — Članstvo in priložnosti
 
+Za včlanitev sem uporabil uradni obrazec KMŠ, možnosti sodelovanja pa predstavil na strani Priložnosti. Spodaj so viri in opombe.
+
+
 ## Viri in obseg trditev
 
 Pregledano 3. 11. 2026:

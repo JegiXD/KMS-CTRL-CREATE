@@ -1,5 +1,8 @@
 # 08 — Kontakt in newsletter
 
+Na strani sem dodal kontaktne podatke, e-poštni osnutek in prikaz prijave na e-novice. Zemljevid je v sedanji različici na strani Pisarna. Spodaj so viri in zapisi prejšnjih korakov.
+
+
 ## Preverjeni kontaktni podatki
 
 Neposreden pregled 3. 11. 2026 je na vseh treh straneh [Domov](https://www.klub-kms.si/), [O nas](https://www.klub-kms.si/o-nas/) in [Ideje članov](https://www.klub-kms.si/ideje-clanov/) vrnil HTTP 200 ter enak kontakt v nogi:

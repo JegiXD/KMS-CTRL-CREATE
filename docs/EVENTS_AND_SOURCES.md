@@ -1,5 +1,8 @@
 # 05 — Dogodki in uradni viri
 
+Projekte KMŠ sem predstavil z opisi, fotografijami in filtri. Tu so viri za posamezne projekte in datumi pregledov.
+
+
 ## Kaj je prikazano
 
 `/dogodki` je pregled osmih projektov KMŠ, ne koledar prihodnjih izvedb. Opisi so kratki uredniški povzetki uradnih projektnih strani. Kategorije so uredniška razvrstitev prototipa, ne uradna taksonomija KMŠ. Niso dodani nepotrjeni termini, cene, nove lokacije ali obljube o ponavljanju dogodkov.

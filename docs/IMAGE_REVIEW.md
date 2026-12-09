@@ -1,5 +1,8 @@
 # 09 — Slike in branding (4. 11. 2026)
 
+Tu sem zabeležil pregled slik, njihovih opisov in velikosti. Zapis prikazuje stanje ob takratnem pregledu.
+
+
 Zapis in predogledi tega koraka prikazujejo tedanjo monokromatsko paleto. Poznejše ponovno navodilo RED / WHITE spreminja barve prikaza, ne slikovnih datotek ali njihovega izvora; veljavno stanje in novi predogledi so v [BRAND_COLORS.md](BRAND_COLORS.md).
 
 ## Popis in izvor

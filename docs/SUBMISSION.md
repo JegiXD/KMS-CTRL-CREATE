@@ -1,12 +1,8 @@
-# KMŠ / CTRL+CREATE — osnutek oddaje
+# KMŠ / CTRL+CREATE — zapiski za oddajo
 
-> Aktualni opis projekta, pregled orodij in kontrolni seznam so v [CTRL_CREATE_SUBMISSION.md](CTRL_CREATE_SUBMISSION.md). Ta daljši dokument je zgodovinski delovni osnutek in vsebuje zapise prejšnjih faz.
+Pripravil sem prenovo spletne strani KMŠ kot študentsko digitalno revijo. Za oddajo uporabljam krajši opis v dokumentu [Predstavitev projekta](CTRL_CREATE_SUBMISSION.md). Spodaj sem ohranil delovne zapiske in rezultate preizkusov iz prejšnjih faz.
 
-Stanje: celovita editorial prenova, 4. 11. 2026. Prejšnje faze so zabeležene v [CHANGELOG.md](CHANGELOG.md); veljavno izvedbo, seznam datotek in dejanske teste opisuje [EDITORIAL_REDESIGN.md](EDITORIAL_REDESIGN.md).
-
-## Izvorna koda in dostop
-
-[GitHub — JegiXD/KMS-CTRL-CREATE](https://github.com/JegiXD/KMS-CTRL-CREATE), dosedanji repozitorij projekta. Ta prenova je izvedena lokalno; v tem koraku ni novega commita, pusha ali javne objave. GitHub povezava sama ni javno gostujoč prototip. Za deljivo povezavo objavi `dist/` na statičnem gostovanju s SPA fallbackom.
+[Spletna predstavitev](https://kms-ctrl-create.tilen-jeger.workers.dev) · [Izvorna koda](https://github.com/JegiXD/KMS-CTRL-CREATE)
 
 ## Ideja — osnutek za oddajo
 

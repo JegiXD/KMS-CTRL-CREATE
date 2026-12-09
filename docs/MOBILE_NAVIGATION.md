@@ -1,5 +1,8 @@
 # Mobilni prikaz in hamburger meni — 4. 11. 2026
 
+Na telefonu sem dodal zložljiv meni z večjimi območji za dotik, označeno aktivno stranjo in podporo tipkovnici. Spodaj so podrobnosti in izvedeni preizkusi.
+
+
 Ciljna dopolnitev obstoječega editorial prikaza; brez nove navigacijske strukture, knjižnice ali spremembe poti. Barve, fotografije, podatki in scroll zgodba ostanejo ohranjeni.
 
 ## Izvedba

@@ -1,5 +1,8 @@
 # KMŠ — celovita editorial prenova
 
+Stran sem oblikoval kot svetlo študentsko revijo. Spodnji zapis opisuje izvedbo 4. novembra in takratne preizkuse. Poznejše popravke sem zbral v dnevniku sprememb.
+
+
 Izvedba: 4. 11. 2026. Ta dokument opisuje najnovejšo različico, ki nadomešča starejšo fotografsko pin sceno in prejšnja navodila o paleti. Načrt je v [EDITORIAL_REDESIGN_PLAN.md](EDITORIAL_REDESIGN_PLAN.md).
 
 ## Koncept in referenca

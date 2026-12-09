@@ -1,5 +1,8 @@
 # 04 — Povezani scroll
 
+S fotografijami sem povezal vsebinske odseke domače strani. Spodaj je zapis prvotne izvedbe. Dolgo pripeto galerijo sem pozneje zamenjal z odsekom Pisarna.
+
+
 ## Izvedba
 
 `ScrollStory.tsx` po uvodu ponovno uporabi tri lokalne slike iz hero sekcije. Naslov dogodkov je del iste scene, seznam projektov v `Home.tsx` pa se na njenem belem ozadju nadaljuje brez podvojenega naslova. Seznam uporablja `aria-labelledby="story-next-title"`; dekorativni napis »SKUPAJ.« je skrit pred bralniki zaslona. V animirano skriti ploskvi ni interaktivnih elementov.

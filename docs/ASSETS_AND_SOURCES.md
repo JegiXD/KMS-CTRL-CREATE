@@ -1,5 +1,8 @@
 # URADNI VIRI, LOGOTIP IN FOTOGRAFIJE
 
+Tu sem zbral gradiva, ki sem jih uporabil ali pregledal med razvojem, ter njihove vire. Datirani zapisi prikazujejo tudi prejšnje različice.
+
+
 ## Trenutno stanje po uvozu foto paketa (4. 11. 2026)
 Hero, povezana zgodba in vseh osem projektov uporabljajo dejanske fotografije z uradnih strani KMŠ, z lokalnim WebP/JPEG in navedbami virov. Uporabnik je v pogovoru potrdil dovoljenje KMŠ za uporabo fotografij. To je evidentirana uporabnikova potrditev; avtorjev, ki niso objavljeni, ne izmišljamo.
 

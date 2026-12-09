@@ -1,5 +1,8 @@
 # KMŠ — veljavni experimental editorial sistem (4. 11. 2026)
 
+Za končno podobo sem izbral rdečo, belo in svetle rožnate površine. Spodaj sem zbral barvne vrednosti, primere uporabe in preverjanja kontrasta.
+
+
 Najnovejše uporabnikovo naročilo »Complete Experimental Editorial Website Redesign« razširja rdeče-belo paleto z omejeno mornarsko modro in nadomešča starejši sistem spodaj. Izvedba je v `src/editorial.css`, naloženem za osnovnim `styles.css`.
 
 | Token | Barva | Namen |

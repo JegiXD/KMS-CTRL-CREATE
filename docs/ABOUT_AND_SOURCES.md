@@ -1,5 +1,8 @@
 # 06 — O nas, ekipa in organi
 
+Podatke o ekipi, vodstvu in organih sem povzel po uradni strani KMŠ. Spodaj sem zbral povezave, datume preverjanja in opombe o fotografijah.
+
+
 ## Vir in stanje preverjanja
 
 Primarni vir: [KMŠ – O nas](https://www.klub-kms.si/o-nas/), neposredno pregledan 3. 11. 2026 (HTTP 200). Preverjeni so razdelki Kdo smo, Svetnik Sveta ŠOLS in Zveze ŠKIS, Vodje sekcij ter Struktura. Poslanstvo in vsebinski poudarki so povzeti tudi po [uradni domači strani](https://www.klub-kms.si/).

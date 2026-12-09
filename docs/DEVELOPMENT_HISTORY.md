@@ -1,5 +1,8 @@
 # Razvojna zgodovina
 
+Tu sem zbral glavne korake od prve zasnove do uredniške prenove, da lahko sledim razvoju projekta.
+
+
 Ta povzetek združuje Git zapise in obstoječe projektne dnevnike. Datumi commitov so preverljivi v lokalni Git zgodovini; podrobnejši razvojni koraki izhajajo iz projektnih dokumentov in niso vsi predstavljeni z ločenim commitom. Izvirni PDF natečajnega briefa ni priložen.
 
 ## Git zgodovina

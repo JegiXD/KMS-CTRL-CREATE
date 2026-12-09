@@ -1,5 +1,8 @@
 # Optimizacija animacij in UX — 4. 11. 2026
 
+Animacije sem skrajšal, da obiskovalec hitreje pride do vsebine. Spodaj so meritve in preizkusi takratne različice. V poznejši različici sem pripeto galerijo zamenjal z odsekom Pisarna.
+
+
 Obseg: ohranjen editorial sistem, vse strani, barve, fotografije in povezovalna SVG grafika. Spremembe ciljajo trajanje, odzivnost, prazen scroll prostor in dostopnost. Brez novih knjižnic ali sprememb uradnih vsebin.
 
 ## Pregled in izvedene spremembe

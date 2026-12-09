@@ -1,5 +1,8 @@
 # Uvoz fotografij KMŠ — 4. 11. 2026
 
+Tu sem zapisal, od kod prihajajo fotografije KMŠ, katere datoteke uporablja stran in kako je bilo potrjeno dovoljenje za uporabo.
+
+
 ## Dovoljenje in obseg
 
 Uporabnik je v pogovoru izrecno sporočil, da ima dovoljenje KMŠ za prenos in uporabo slik z njihovih strani. To dovoljenje je evidentirano kot uporabnikova potrditev, ne kot neodvisno pridobljena pisna licenca. Uporabljeni so javni viri klub-kms.si; prijave v družbena omrežja, zasebni albumi in obhajanje zaščit niso uporabljeni. Fotografov, ki niso navedeni na sliki ali viru, ne izmišljamo.

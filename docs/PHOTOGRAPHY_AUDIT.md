@@ -1,5 +1,8 @@
 # Pregled in uravnoteženje fotografij — 4. 11. 2026
 
+Pregledal sem, katere prizore in portrete imam na voljo, kje se ponavljajo in kateri imajo potrjen vir. Spodaj sem zbral rezultate pregleda.
+
+
 Obseg: fotografije, prikazna velikost in preverjena povezava oseb s slikami; brez nove zasnove strani, poti ali animacijskih časovnic. Pregledani so katalogi, vsa mesta uporabe v komponentah, javni rastrski popis in uvoženi paket. Izbrani izvirniki so neposredno vizualno pregledani. Brez ustvarjanja screenshotov ali novih slikovnih predogledov.
 
 ## Ugotovitve in izvedeni popravki
