@@ -17,6 +17,8 @@ Stran sem zasnoval kot študentsko revijo. Uporabil sem veliko tipografijo, rde�
 
 Projekt uporablja React, TypeScript, Vite in GSAP. Vsebino urejam v datotekah projekta. Objava poteka prek Cloudflare Workers.
 
+Podstrani uporabljajo razporeditev po vzoru Pisarne. Fotografije so na širših zaslonih izmenično levo ali desno od besedila, na ožjih pa pod njim.
+
 ## Lokalni zagon
 
 Za lokalni zagon potrebuješ Node.js in npm.

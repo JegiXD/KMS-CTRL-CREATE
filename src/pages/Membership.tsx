@@ -7,12 +7,14 @@ import { membershipBenefits, membershipInfoUrl, participationCheckedAt } from '.
 export default function Membership() {
   return (
     <>
-      <section className="page-hero has-photo participation-hero" aria-labelledby="membership-title">
-        <p className="eyebrow">04 / ČLANSTVO</p>
-        <h1 id="membership-title">TVOJE MESTO<br /><em>JE MED NAMI.</em></h1>
-        <p className="lead">Za študente in dijake, ki želijo nova poznanstva, izkušnje in skupna doživetja. Postani del KMŠ.</p>
-        <div className="participation-actions"><a className="text-link" href="#ugodnosti">KAJ MI PRINESE ČLANSTVO? <ArrowDown className="inline-arrow" aria-hidden="true" /></a></div>
-        <EditorialPhoto image="cantusStage" className="page-hero-photo" />
+      <section className="page-hero subpage-hero editorial-spread participation-hero" aria-labelledby="membership-title">
+        <div>
+          <p className="eyebrow">ČLANSTVO</p>
+          <h1 id="membership-title">TVOJE MESTO<br /><em>JE MED NAMI.</em></h1>
+          <p className="lead">Za študente in dijake, ki želijo nova poznanstva, izkušnje in skupna doživetja. Postani del KMŠ.</p>
+          <div className="participation-actions"><a className="text-link" href="#ugodnosti">KAJ MI PRINESE ČLANSTVO? <ArrowDown className="inline-arrow" aria-hidden="true" /></a></div>
+        </div>
+        <EditorialPhoto image="cantusStage" />
       </section>
       <section id="ugodnosti" className="section membership-benefits" aria-labelledby="benefits-title">
         <p className="eyebrow">LJUDJE, ZNANJE, DOŽIVETJA</p>

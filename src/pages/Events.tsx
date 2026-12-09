@@ -13,12 +13,14 @@ export default function Events() {
 
   return (
     <>
-      <section className="page-hero has-photo events-hero" aria-labelledby="events-title">
-        <p className="eyebrow">02 / DOGODKI & PROJEKTI</p>
-        <h1 id="events-title">NAJDI SVOJE<br /><em>DOGAJANJE.</em></h1>
-        <p className="lead">Od glasbe in ustvarjanja do humorja in dobrodelnosti. Spoznaj projekte, s katerimi KMŠ povezuje študentski Maribor.</p>
-        <a className="text-link" href="#projects">RAZIŠČI PROJEKTE <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
-        <EditorialPhoto image="ftrgatevCrowd" className="page-hero-photo" />
+      <section className="page-hero subpage-hero editorial-spread events-hero" aria-labelledby="events-title">
+        <div>
+          <p className="eyebrow">DOGODKI</p>
+          <h1 id="events-title">NAJDI SVOJE<br /><em>DOGAJANJE.</em></h1>
+          <p className="lead">Od glasbe in ustvarjanja do humorja in dobrodelnosti. Spoznaj projekte, s katerimi KMŠ povezuje študentski Maribor.</p>
+          <a className="text-link" href="#projects">RAZIŠČI PROJEKTE <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
+        </div>
+        <EditorialPhoto image="ftrgatevCrowd" />
       </section>
       <section id="projects" className="section projects-section" aria-labelledby="projects-title">
         <div className="projects-heading">

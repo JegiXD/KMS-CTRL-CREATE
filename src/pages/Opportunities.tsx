@@ -6,17 +6,19 @@ import { ideasInfoUrl, membershipInfoUrl, opportunities } from '../data/particip
 export default function Opportunities() {
   return (
     <>
-      <section className="page-hero has-photo participation-hero" aria-labelledby="opportunities-title">
-        <p className="eyebrow">05 / PRILOŽNOSTI</p><h1 id="opportunities-title">TVOJA IDEJA.<br /><em>SKUPNA ZGODBA.</em></h1>
-        <p className="lead">Organiziraj, ustvarjaj ali predlagaj nekaj novega. Izberi način, kako bi želel sodelovati z ekipo KMŠ.</p>
-        <div className="participation-actions"><a className="pill" href="#nacini-sodelovanja">NAJDI SVOJ NAČIN <ArrowDown className="inline-arrow" aria-hidden="true" /></a><MembershipLink label="ŽELIM SE VČLANITI" className="text-link membership-text-link" /></div>
-        <EditorialPhoto image="kreativa" className="page-hero-photo" />
+      <section className="page-hero subpage-hero editorial-spread participation-hero" aria-labelledby="opportunities-title">
+        <div>
+          <p className="eyebrow">PRILOŽNOSTI</p><h1 id="opportunities-title">TVOJA IDEJA.<br /><em>SKUPNA ZGODBA.</em></h1>
+          <p className="lead">Organiziraj, ustvarjaj ali predlagaj nekaj novega. Izberi način, kako bi želel sodelovati z ekipo KMŠ.</p>
+          <div className="participation-actions"><a className="pill" href="#nacini-sodelovanja">NAJDI SVOJ NAČIN <ArrowDown className="inline-arrow" aria-hidden="true" /></a><MembershipLink label="ŽELIM SE VČLANITI" className="text-link membership-text-link" /></div>
+        </div>
+        <EditorialPhoto image="kreativa" />
       </section>
       <section id="nacini-sodelovanja" className="section opportunities-section" aria-labelledby="ways-title">
         <p className="eyebrow">TRI POTI DO SODELOVANJA</p><h2 id="ways-title">IZBERI <em>SVOJO VLOGO.</em></h2>
-        <div className="opportunity-list">{opportunities.map((opportunity, index) => (
+        <div className="opportunity-list">{opportunities.map(opportunity => (
           <article className="opportunity-card" key={opportunity.id} aria-labelledby={opportunity.id}>
-            <div className="opportunity-intro"><p className="eyebrow">0{index + 1} / {opportunity.tag}</p><h3 id={opportunity.id}>{opportunity.title}</h3><p>{opportunity.description}</p></div>
+            <div className="opportunity-intro"><p className="eyebrow">{opportunity.tag}</p><h3 id={opportunity.id}>{opportunity.title}</h3><p>{opportunity.description}</p></div>
             <div className="opportunity-action"><p className="opportunity-prompts-title">Za prvi stik nam povej:</p><ul>{opportunity.prompts.map(prompt => <li key={prompt}>{prompt}</li>)}</ul><a className="pill" href={opportunity.href}>{opportunity.cta}<Mail size={18} aria-hidden="true" /></a><p className="helper">Odpre e-poštni program z osnutkom sporočila. Sporočilo pošlješ sam.</p></div>
           </article>
         ))}</div>

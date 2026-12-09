@@ -10,14 +10,15 @@ export default function Pisarna() {
 
   return (
     <>
-      <section className="page-hero pisarna-hero" aria-labelledby="pisarna-title">
+      <section className="page-hero subpage-hero pisarna-hero editorial-spread" aria-labelledby="pisarna-title">
         <div>
+          <p className="eyebrow">PISARNA</p>
           <h1 id="pisarna-title">PISARNA <em>KMŠ.</em></h1>
           <p className="lead">Kavarna in prostor za učenje, druženje ter manjše koncerte v središču Maribora.</p>
         </div>
         <EditorialPhoto image="pisarna" priority />
       </section>
-      <section className="section white-section pisarna-spread pisarna-spread-about" aria-labelledby="pisarna-about">
+      <section className="section white-section editorial-spread editorial-spread-reverse" aria-labelledby="pisarna-about">
         <div>
           <h2 id="pisarna-about">KAJ JE <em>PISARNA?</em></h2>
           <p className="lead">Pisarna je kavarna in prostor Kluba mariborskih študentov v središču Maribora. Čez dan lahko prideš na kavo, se dobiš s prijatelji ali poiščeš kotiček za učenje in delo.</p>
@@ -25,7 +26,7 @@ export default function Pisarna() {
         </div>
         <EditorialPhoto image="standup" />
       </section>
-      <section className="section pisarna-spread pisarna-spread-events" aria-labelledby="pisarna-events">
+      <section className="section editorial-spread pisarna-spread-events" aria-labelledby="pisarna-events">
         <div>
           <h2 id="pisarna-events">DOGAJANJE <em>V PISARNI.</em></h2>
           <p className="lead">Jeseni 2026 so aktivisti KMŠ preuredili Pisarno in jo opremili z ozvočenjem ter inštrumenti. Na prvem Džem sešnu 9. oktobra so obiskovalci lahko stopili na oder, zapeli ali zaigrali.</p>

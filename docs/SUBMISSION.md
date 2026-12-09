@@ -4,6 +4,8 @@ Pripravil sem prenovo spletne strani KMŠ kot študentsko digitalno revijo. Za o
 
 [Spletna predstavitev](https://kms-ctrl-create.tilen-jeger.workers.dev) · [Izvorna koda](https://github.com/JegiXD/KMS-CTRL-CREATE)
 
+Novejša posodobitev: Codex je podstrani uskladil z razporeditvijo Pisarne in ohranil skupno uredniško ozadje.
+
 ## Ideja — osnutek za oddajo
 
 Spletno stran Kluba mariborskih študentov sem zasnoval kot interaktivno digitalno revijo o mladih, glasbi in skupnosti. Sporočilo »Maribor. Mladi. Brez meja.« obiskovalca povabi v prostor, kjer ideje postanejo skupna doživetja. Velika kondenzirana tipografija, papirnate fotografske plasti in izvirne ročne SVG poteze ustvarjajo izrazito uredniško podobo. Rdeča in bela ohranjata identiteto KMŠ, nežne rožnate površine ter majhni mornarsko modri poudarki pa ji dodajo igrivost.

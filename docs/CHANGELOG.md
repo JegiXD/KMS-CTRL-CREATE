@@ -2,6 +2,10 @@
 
 Opomba 4. 11. 2026: vsi slikovni predogledi iz zgodovinskih zapisov so na uporabnikovo zahtevo izbrisani. Novih ne ustvarjamo.
 
+## Uredniška razporeditev podstrani
+
+Codex je razporeditev Pisarne uporabil na podstraneh. Uvodne fotografije so del mreže, pri izbranih odsekih se stran fotografije izmenjuje.
+
 ## 2026-12-01 — Objava prek Cloudflara
 
 Codex je na zahtevo uporabnika odstranil GitHub Actions workflow za GitHub Pages. Produkcijska objava poteka prek Cloudflara iz veje `main`.

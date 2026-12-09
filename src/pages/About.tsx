@@ -8,28 +8,32 @@ import { aboutContentCheckedAt, aboutSource, clubBodies, sectionLeads, team } fr
 export default function About() {
   return (
     <>
-      <section className="page-hero has-photo about-hero" aria-labelledby="about-title">
-        <p className="eyebrow">01 / O NAS</p>
-        <h1 id="about-title">LJUDJE.<br /><em>IDEJE. KMŠ.</em></h1>
-        <p className="lead">Skupnost mladih, ki povezuje študentski Maribor in odpira prostor za znanje, ustvarjanje in skupna doživetja.</p>
-        <nav className="about-jump-links" aria-label="Vsebina strani O nas">
-          <a className="text-link" href="#poslanstvo">POSLANSTVO <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
-          <a className="text-link" href="#ekipa">EKIPA <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
-          <a className="text-link" href="#organi">ORGANI DRUŠTVA <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
-        </nav>
-        <EditorialPhoto image="cantusTogether" className="page-hero-photo" />
+      <section className="page-hero subpage-hero editorial-spread about-hero" aria-labelledby="about-title">
+        <div>
+          <p className="eyebrow">O NAS</p>
+          <h1 id="about-title">LJUDJE.<br /><em>IDEJE. KMŠ.</em></h1>
+          <p className="lead">Skupnost mladih, ki povezuje študentski Maribor in odpira prostor za znanje, ustvarjanje in skupna doživetja.</p>
+          <nav className="about-jump-links" aria-label="Vsebina strani O nas">
+            <a className="text-link" href="#poslanstvo">POSLANSTVO <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
+            <a className="text-link" href="#ekipa">EKIPA <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
+            <a className="text-link" href="#organi">ORGANI DRUŠTVA <ArrowDown className="inline-arrow" aria-hidden="true" /></a>
+          </nav>
+        </div>
+        <EditorialPhoto image="cantusTogether" />
       </section>
       <section id="poslanstvo" className="section about-mission" aria-labelledby="mission-title">
-        <EditorialPhoto image="dobrodelnost" />
-        <Reveal>
-          <p className="eyebrow">POVEZUJE NAS ISTI NAMEN</p>
-          <h2 id="mission-title">VEČ PROSTORA<br /><em>ZA MLADE.</em></h2>
-          <p className="lead">KMŠ z dogodki in obštudijskimi dejavnostmi bogati vsakdan mladih v Mariboru. Spodbuja razvijanje talentov, pridobivanje izkušenj in osebno rast.</p>
-        </Reveal>
+        <div className="editorial-spread editorial-spread-reverse">
+          <Reveal>
+            <p className="eyebrow">POVEZUJE NAS ISTI NAMEN</p>
+            <h2 id="mission-title">VEČ PROSTORA<br /><em>ZA MLADE.</em></h2>
+            <p className="lead">KMŠ z dogodki in obštudijskimi dejavnostmi bogati vsakdan mladih v Mariboru. Spodbuja razvijanje talentov, pridobivanje izkušenj in osebno rast.</p>
+          </Reveal>
+          <EditorialPhoto image="dobrodelnost" />
+        </div>
         <div className="about-principles">
-          <article><span className="eyebrow">01 / POVEZOVANJE</span><h3>Najdi svojo skupnost.</h3><p>Prostor za druženje, nova poznanstva in sodelovanje pri skupnih idejah.</p></article>
-          <article><span className="eyebrow">02 / ZNANJE</span><h3>Preizkusi nekaj novega.</h3><p>Priložnosti za učenje in ustvarjanje tudi zunaj predavalnic.</p></article>
-          <article><span className="eyebrow">03 / SOLIDARNOST</span><h3>Prispevaj k skupnemu.</h3><p>Povezovanje skozi pomoč in projekte za skupnost.</p></article>
+          <article><span className="eyebrow">POVEZOVANJE</span><h3>Najdi svojo skupnost.</h3><p>Prostor za druženje, nova poznanstva in sodelovanje pri skupnih idejah.</p></article>
+          <article><span className="eyebrow">ZNANJE</span><h3>Preizkusi nekaj novega.</h3><p>Priložnosti za učenje in ustvarjanje tudi zunaj predavalnic.</p></article>
+          <article><span className="eyebrow">SOLIDARNOST</span><h3>Prispevaj k skupnemu.</h3><p>Povezovanje skozi pomoč in projekte za skupnost.</p></article>
         </div>
         <Link className="pill" to="/priloznosti">ODKRIJ MOŽNOSTI SODELOVANJA <ArrowUpRight size={18} aria-hidden="true" /></Link>
       </section>
@@ -64,9 +68,9 @@ export default function About() {
         <h2 id="bodies-title">SKUPAJ <em>ODLOČAMO.</em></h2>
         <div className="about-assembly"><h3>Skupščina</h3><p>Najvišji organ društva sestavljajo vsi redni člani. Skupščina voli organe, ki skrbijo za delovanje in nadzor društva.</p></div>
         <div className="body-list">
-          {clubBodies.map((body, index) => (
+          {clubBodies.map(body => (
             <article className="body-card" key={body.id} aria-labelledby={body.id}>
-              <div className="body-description"><p className="eyebrow">0{index + 1} / ORGAN DRUŠTVA</p><h3 id={body.id}>{body.title}</h3><p>{body.description}</p></div>
+              <div className="body-description"><p className="eyebrow">ORGAN DRUŠTVA</p><h3 id={body.id}>{body.title}</h3><p>{body.description}</p></div>
               <ul className="body-members">{body.members.map(member => <li key={member.name}><strong>{member.name}</strong>{member.role && <span>{member.role}</span>}</li>)}</ul>
             </article>
           ))}

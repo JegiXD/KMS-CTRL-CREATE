@@ -7,11 +7,13 @@ import { buildContactMailto } from '../utils/contact';
 export default function Contact() {
   return (
     <>
-      <section className="page-hero has-photo contact-hero" aria-labelledby="contact-title">
-        <p className="eyebrow">06 / KONTAKT</p><h1 id="contact-title">ZAČNIMO<br /><em>POGOVOR.</em></h1>
-        <p className="lead">Za vprašanja, ideje in sodelovanje. Poišči nas v Mariboru, pokliči ali pripravi e-poštno sporočilo.</p>
-        <a className="pill" href={`mailto:${clubContact.email}`}>ODPRI E-POŠTO <Mail size={18} aria-hidden="true" /></a>
-        <EditorialPhoto image="dobrodelnost" className="page-hero-photo" />
+      <section className="page-hero subpage-hero editorial-spread contact-hero" aria-labelledby="contact-title">
+        <div>
+          <p className="eyebrow">KONTAKT</p><h1 id="contact-title">ZAČNIMO<br /><em>POGOVOR.</em></h1>
+          <p className="lead">Za vprašanja, ideje in sodelovanje. Poišči nas v Mariboru, pokliči ali pripravi e-poštno sporočilo.</p>
+          <a className="pill" href={`mailto:${clubContact.email}`}>ODPRI E-POŠTO <Mail size={18} aria-hidden="true" /></a>
+        </div>
+        <EditorialPhoto image="dobrodelnost" />
       </section>
       <section className="section contact-grid contact-details" aria-labelledby="contact-details-title">
         <div>
